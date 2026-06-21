@@ -35,7 +35,6 @@ tests/                       experiment harness
 ├── analyze_*.py             result analysis
 └── results/                 trial data
 docs/                        research design, plans, related work, reports
-lexlink-log-analyst-workspace/   skill-evaluation workspace
 ```
 
 Local working material, **git-ignored** (paper-writer skill convention — the clean
