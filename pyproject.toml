@@ -40,6 +40,11 @@ dev = [
 ]
 
 [tool.pytest.ini_options]
+# tests/ holds real, offline unit tests. The experiment harness lives in src/
+# and is run as a module (python -m src.run_experiment), never collected here.
+# pythonpath="." lets tests import the package as `src.experiment.*`.
 testpaths = ["tests"]
+pythonpath = ["."]
 python_files = ["test_*.py"]
 python_functions = ["test_*"]
+norecursedirs = ["archive", "src", "paperwork", "docs"]

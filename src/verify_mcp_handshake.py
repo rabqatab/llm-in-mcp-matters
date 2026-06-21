@@ -1,6 +1,6 @@
 """Dry-run check for the stub MCP server — no LLM calls.
 
-Spawns tests/stub_mcp_server.py via stdio, performs the real MCP initialize
+Spawns src/servers/stub_mcp_server.py via stdio, performs the real MCP initialize
 handshake, reads back the server's `instructions` field and `tools/list`
 response, and prints both. If this works, the proper-MCP-host harness will
 work; if it doesn't, we fix it here before spending API credits.
@@ -17,7 +17,7 @@ from mcp.client.stdio import stdio_client
 async def probe(condition: str) -> None:
     params = StdioServerParameters(
         command=sys.executable,
-        args=["-m", "tests.stub_mcp_server"],
+        args=["-m", "src.servers.stub_mcp_server"],
         env={**os.environ, "LEXLINK_STUB_CONDITION": condition},
     )
 

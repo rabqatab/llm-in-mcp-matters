@@ -8,9 +8,9 @@ Reads per-RQ JSONL trial files and produces:
   - Paper-ready summary tables
 
 Usage:
-  uv run python -m tests.analyze_results                # all analyses
-  uv run python -m tests.analyze_results --rq rq1       # single RQ
-  uv run python -m tests.analyze_results --rq rq1 --csv # export CSV
+  uv run python -m src.analyze_results                # all analyses
+  uv run python -m src.analyze_results --rq rq1       # single RQ
+  uv run python -m src.analyze_results --rq rq1 --csv # export CSV
 """
 
 import argparse
@@ -22,7 +22,8 @@ from pathlib import Path
 from statistics import mean, stdev
 from math import sqrt
 
-RESULTS_DIR = Path("tests/results")
+# Resolve results/ next to this script so analysis works from any CWD.
+RESULTS_DIR = Path(__file__).resolve().parent / "results"
 
 # ── Data loading ──────────────────────────────────────────────────
 

@@ -203,10 +203,10 @@ B and C modify server instructions text (system-prompt channel). D modifies the 
 - [x] API key rotation (cycle through 10 GOOGLE_API_KEYS for Gemini rate limits)
 - [ ] Verify API access for new models (gpt-5-turbo, gpt-5.4, gemini-3.1-flash-lite)
 
-**Harness architecture** (`tests/experiment/` package):
+**Harness architecture** (`src/experiment/` package):
 
 ```
-tests/experiment/
+src/experiment/
 ├── models.py          27 LLMs, 9 conditions, quick subset
 ├── servers.py         5 MCP server definitions
 ├── callers.py         3 provider callers + retry + 10-key rotation
@@ -216,7 +216,8 @@ tests/experiment/
 ├── runner.py          Resume-capable trial runner
 └── phases.py          RQ1/RQ2/RQ3/RQ4 phase definitions
 
-tests/run_experiment.py   CLI: --phase rq1|rq2|rq3|rq4|all --quick --dry-run --rounds N
+src/servers/             5 stub MCP servers (spawned as python -m src.servers.stub_*)
+src/run_experiment.py    CLI: --phase rq1|rq2|rq3|rq4|all --quick --dry-run --rounds N
 ```
 
 **Integration verified** (Apr 27–28):
@@ -236,10 +237,10 @@ tests/run_experiment.py   CLI: --phase rq1|rq2|rq3|rq4|all --quick --dry-run --r
 
 Execution commands:
 ```bash
-uv run python -m tests.run_experiment --phase rq1   # ~60k trials, resume-safe
-uv run python -m tests.run_experiment --phase rq2   # ~2.7k trials
-uv run python -m tests.run_experiment --phase rq3   # ~2k trials
-uv run python -m tests.run_experiment --phase rq4   # ~24k trials
+uv run python -m src.run_experiment --phase rq1   # ~60k trials, resume-safe
+uv run python -m src.run_experiment --phase rq2   # ~2.7k trials
+uv run python -m src.run_experiment --phase rq3   # ~2k trials
+uv run python -m src.run_experiment --phase rq4   # ~24k trials
 ```
 
 ### Analysis (May 2–3)

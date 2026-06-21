@@ -6,7 +6,8 @@ from .models import ALL_MODELS, ALL_CONDITIONS, ROUNDS
 from .servers import SERVERS
 from .runner import load_completed, run_cell
 
-RESULTS_DIR = Path("tests/results")
+# Resolve results/ at the package root (src/results) regardless of CWD.
+RESULTS_DIR = Path(__file__).resolve().parents[1] / "results"
 
 RQ4_KEY_CONDITIONS = ["baseline", "no_search", "BCD"]
 

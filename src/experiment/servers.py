@@ -2,7 +2,7 @@
 
 SERVERS = {
     "lexlink": {
-        "module": "tests.stub_mcp_server",
+        "module": "src.servers.stub_mcp_server",
         "condition_env": "LEXLINK_STUB_CONDITION",
         "service_tools": ["eflaw_service", "eflaw_josub"],  # Both use cached ID
         "search_tools": ["eflaw_search"],
@@ -15,7 +15,7 @@ SERVERS = {
         ],
     },
     "geolookup": {
-        "module": "tests.stub_geolookup_server",
+        "module": "src.servers.stub_geolookup_server",
         "condition_env": "GEOLOOKUP_CONDITION",
         "service_tools": ["get_weather"],
         "search_tools": ["geocode"],
@@ -28,7 +28,7 @@ SERVERS = {
         ],
     },
     "papersearch": {
-        "module": "tests.stub_papersearch_server",
+        "module": "src.servers.stub_papersearch_server",
         "condition_env": "PAPERSEARCH_CONDITION",
         "service_tools": ["get_paper"],
         "search_tools": ["search_papers"],
@@ -41,7 +41,7 @@ SERVERS = {
         ],
     },
     "dbquery": {
-        "module": "tests.stub_dbquery_server",
+        "module": "src.servers.stub_dbquery_server",
         "condition_env": "DBQUERY_CONDITION",
         "service_tools": ["run_query"],
         "search_tools": ["describe_table"],
@@ -54,7 +54,7 @@ SERVERS = {
         ],
     },
     "contactbook": {
-        "module": "tests.stub_contactbook_server",
+        "module": "src.servers.stub_contactbook_server",
         "condition_env": "CONTACTBOOK_CONDITION",
         "service_tools": ["send_message"],
         "search_tools": ["find_contact"],

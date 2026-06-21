@@ -1,6 +1,6 @@
 #!/bin/bash
 # Quick experiment progress monitor
-# Usage: bash tests/monitor_experiment.sh
+# Usage: bash src/monitor_experiment.sh
 
 echo "=== Experiment Status ==="
 echo ""
@@ -16,7 +16,7 @@ echo ""
 
 # Trial counts per phase
 echo "=== Trial Counts ==="
-for f in tests/results/rq{1,2,3,4}_trials.jsonl; do
+for f in src/results/rq{1,2,3,4}_trials.jsonl; do
     if [ -f "$f" ]; then
         count=$(wc -l < "$f")
         name=$(basename "$f" .jsonl)
@@ -27,7 +27,7 @@ echo ""
 
 # Latest trial
 echo "=== Latest Trial ==="
-for f in tests/results/rq{1,2,3,4}_trials.jsonl; do
+for f in src/results/rq{1,2,3,4}_trials.jsonl; do
     if [ -f "$f" ]; then
         tail -1 "$f" | python3 -c "
 import json, sys
@@ -39,13 +39,13 @@ done
 echo ""
 
 # Per-server breakdown (RQ1 only)
-if [ -f tests/results/rq1_trials.jsonl ]; then
+if [ -f src/results/rq1_trials.jsonl ]; then
     echo "=== RQ1 Per-Server ==="
     python3 -c "
 import json
 from collections import Counter
 counts = Counter()
-with open('tests/results/rq1_trials.jsonl') as f:
+with open('src/results/rq1_trials.jsonl') as f:
     for line in f:
         r = json.loads(line)
         counts[r['server']] += 1
@@ -61,7 +61,7 @@ fi
 # Errors check
 echo ""
 echo "=== Error Count ==="
-for f in tests/results/rq{1,2,3,4}_trials.jsonl; do
+for f in src/results/rq{1,2,3,4}_trials.jsonl; do
     if [ -f "$f" ]; then
         errors=$(grep -c '"verdict":"ERROR"' "$f" 2>/dev/null || echo 0)
         name=$(basename "$f" .jsonl)

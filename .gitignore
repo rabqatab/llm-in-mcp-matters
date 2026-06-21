@@ -45,6 +45,10 @@ docs/private/
 *.xdv
 *.toc
 
-# Large / raw experiment logs (keep aggregated results in tests/results)
+# Large / raw experiment logs. Aggregated results (*.jsonl/.json/.csv) under
+# src/results/ stay tracked; the raw stdout dumps live on disk but never in git
+# (*.log is already ignored above for LaTeX, which also covers exp_*.log).
 logs/
 *.raw.jsonl
+src/results/experiment_*log*.txt
+src/results/experiment_*rerun*.txt

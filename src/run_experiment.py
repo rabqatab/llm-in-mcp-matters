@@ -2,9 +2,9 @@
 
 Usage examples::
 
-    uv run python -m tests.run_experiment --phase rq1
-    uv run python -m tests.run_experiment --phase rq1 --quick --rounds 1
-    uv run python -m tests.run_experiment --dry-run
+    uv run python -m src.run_experiment --phase rq1
+    uv run python -m src.run_experiment --phase rq1 --quick --rounds 1
+    uv run python -m src.run_experiment --dry-run
 """
 
 import argparse
@@ -76,7 +76,7 @@ async def _probe_server(server_name: str, server_cfg: dict, condition: str) -> N
 
 async def _dry_run() -> None:
     """Probe all servers × 3 conditions without making any LLM API calls."""
-    from tests.experiment.servers import SERVERS
+    from src.experiment.servers import SERVERS
 
     print("[dry-run] Probing servers…")
     total = len(SERVERS) * len(_DRY_RUN_CONDITIONS)
@@ -117,7 +117,7 @@ def _check_api_keys() -> None:
 
 async def main() -> None:
     parser = argparse.ArgumentParser(
-        prog="tests.run_experiment",
+        prog="src.run_experiment",
         description="Run MCP instruction-identity experiment (RQ1–RQ4).",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=__doc__,
@@ -165,8 +165,8 @@ async def main() -> None:
     results_dir.mkdir(parents=True, exist_ok=True)
 
     # 5. Import phase runners and model list
-    from tests.experiment.phases import run_rq1, run_rq2, run_rq3_sample, run_rq4
-    from tests.experiment.models import QUICK_MODELS
+    from src.experiment.phases import run_rq1, run_rq2, run_rq3_sample, run_rq4
+    from src.experiment.models import QUICK_MODELS
 
     models = QUICK_MODELS if args.quick else None
     rounds = args.rounds  # None means "use phase default"

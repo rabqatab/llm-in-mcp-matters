@@ -29,11 +29,16 @@ See [`docs/research-design.md`](docs/research-design.md) and
 Committed to the repo:
 
 ```
-tests/                       experiment harness
-├── experiment/              runner, callers, judge, host, servers, models
-├── stub_*_server.py         5 stub MCP servers (LexLink/GeoLookup/PaperSearch/DBQuery/ContactBook)
-├── analyze_*.py             result analysis
-└── results/                 trial data
+src/                         experiment harness (run as a module: python -m src.…)
+├── experiment/              runner, callers, judge, host, phases, servers, models
+├── servers/                 5 stub MCP servers (LexLink/GeoLookup/PaperSearch/DBQuery/ContactBook)
+├── run_experiment.py        CLI entry point (RQ1–RQ4)
+├── analyze_results.py       result analysis
+├── verify_*.py              offline handshake / seed-ID sanity checks
+├── monitor_experiment.sh    live progress monitor
+└── results/                 aggregated trial data (*.jsonl/.json/.csv; raw stdout logs git-ignored)
+tests/                       real offline unit tests (pytest): judge, schema adapters, host
+archive/                     superseded scripts & POC data (not on the import path; see archive/README.md)
 docs/                        research design, plans, related work, reports
 ```
 
@@ -59,10 +64,14 @@ cp .env.example .env   # add ANTHROPIC_API_KEY / GOOGLE_API_KEY / OPENAI_API_KEY
 
 ## Running the experiment
 
+Run from the repo root so `src` resolves as a package:
+
 ```bash
-python tests/run_experiment.py        # run trials -> tests/results/
-python tests/analyze_results.py        # all RQs
-python tests/analyze_results.py --rq rq1 --csv
+python -m src.run_experiment --dry-run   # probe server handshakes, no API calls
+python -m src.run_experiment --phase rq1 # run trials -> src/results/
+python -m src.analyze_results            # all RQs
+python -m src.analyze_results --rq rq1 --csv
+uv run pytest                            # offline unit tests
 ```
 
 ## Relationship to LexLink
