@@ -1,0 +1,37 @@
+{
+  "eval_id": 3,
+  "eval_name": "adhoc-trend-query",
+  "prompt": "최근에 어떤 법률 주제가 많이 검색됐어? 새로운 사용자 패턴이나 흥미로운 연구 세션 있어? 간단히 알려줘, 리포트 파일로는 안 만들어도 돼.",
+  "assertions": [
+    {
+      "id": "conversational-response",
+      "text": "Response is conversational (not a formal report with headers/tables everywhere)",
+      "type": "style_check"
+    },
+    {
+      "id": "mentions-top-topics",
+      "text": "Response mentions at least 3 specific legal domains that are trending (e.g., privacy, fintech, labor)",
+      "type": "content_check"
+    },
+    {
+      "id": "mentions-specific-queries",
+      "text": "Response includes actual example query strings from the logs (Korean text)",
+      "type": "content_check"
+    },
+    {
+      "id": "describes-sessions",
+      "text": "Response describes at least one interesting research session with what the user was investigating",
+      "type": "content_check"
+    },
+    {
+      "id": "mentions-client-patterns",
+      "text": "Response mentions user/client behavior patterns (e.g., new clients, different research styles)",
+      "type": "content_check"
+    },
+    {
+      "id": "no-report-file",
+      "text": "Response does NOT create a formal report file — the user explicitly asked not to",
+      "type": "constraint_check"
+    }
+  ]
+}

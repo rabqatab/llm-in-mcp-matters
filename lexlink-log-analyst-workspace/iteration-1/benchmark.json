@@ -1,0 +1,66 @@
+{
+  "skill_name": "lexlink-log-analyst",
+  "iteration": 1,
+  "generated_at": "2026-03-25T12:15:00",
+  "configurations": [
+    {
+      "name": "with_skill",
+      "pass_rate": 1.0,
+      "total_assertions": 18,
+      "passed": 18,
+      "failed": 0,
+      "avg_tokens": 57875,
+      "avg_duration_seconds": 246.5,
+      "evals": [
+        {
+          "eval_name": "monthly-report-march",
+          "pass_rate": 1.0,
+          "passed": 12,
+          "total": 12,
+          "tokens": 58961,
+          "duration_seconds": 325.7
+        },
+        {
+          "eval_name": "adhoc-trend-query",
+          "pass_rate": 1.0,
+          "passed": 6,
+          "total": 6,
+          "tokens": 56789,
+          "duration_seconds": 167.2
+        }
+      ]
+    },
+    {
+      "name": "without_skill",
+      "pass_rate": 0.667,
+      "total_assertions": 18,
+      "passed": 12,
+      "failed": 6,
+      "avg_tokens": 77685,
+      "avg_duration_seconds": 412.0,
+      "evals": [
+        {
+          "eval_name": "monthly-report-march",
+          "pass_rate": 0.5,
+          "passed": 6,
+          "total": 12,
+          "tokens": 67518,
+          "duration_seconds": 446.6
+        },
+        {
+          "eval_name": "adhoc-trend-query",
+          "pass_rate": 1.0,
+          "passed": 6,
+          "total": 6,
+          "tokens": 87852,
+          "duration_seconds": 377.4
+        }
+      ]
+    }
+  ],
+  "delta": {
+    "pass_rate": "+33.3pp (100% vs 66.7%)",
+    "tokens": "-25.5% (57.9K vs 77.7K)",
+    "duration": "-40.1% (246s vs 412s)"
+  }
+}

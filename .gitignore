@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+.Python
+build/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# Secrets / API keys
+*.key
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+.obsidian/
+.serena/
+.claude/
+
+# Paper working material — never committed (paper-writer skill convention).
+# Holds the LaTeX sources, figures, drafts, progress logs, versions, and the
+# revision DB. The clean submission is committed to a venue repo by the user.
+paperwork/
+
+# Sensitive research material (raw-log analysis reports)
+docs/private/
+
+# LaTeX build artifacts (in case any .tex is rendered outside paperwork/)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.xdv
+*.toc
+
+# Large / raw experiment logs (keep aggregated results in tests/results)
+logs/
+*.raw.jsonl

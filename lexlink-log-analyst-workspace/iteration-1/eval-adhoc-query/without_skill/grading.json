@@ -1,0 +1,13 @@
+{
+  "eval_id": 3,
+  "eval_name": "adhoc-trend-query",
+  "configuration": "without_skill",
+  "expectations": [
+    {"text": "Conversational response (not a formal report)", "passed": true, "evidence": "Conversational Korean tone"},
+    {"text": "Mentions 3+ trending legal domains", "passed": true, "evidence": "5 domains: real estate/construction, tax, labor, privacy, capital markets"},
+    {"text": "Includes actual Korean query strings", "passed": true, "evidence": "Several real queries: 울산 태양광, 한국자산관리공사 설립, 국유재산법, etc."},
+    {"text": "Describes interesting research sessions", "passed": true, "evidence": "2 sessions described: Ulsan solar ordinance search (5 retries), KAMCO/national property research"},
+    {"text": "Mentions client/user patterns", "passed": true, "evidence": "3 client types mentioned with counts and trend observation"},
+    {"text": "Does NOT create a formal report file", "passed": true, "evidence": "No report file created"}
+  ]
+}

@@ -1,0 +1,517 @@
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+==========================================================================================
+RQ2: Channel Comparison on LexLink
+  server=lexlink  models=23  channels=['instructions', 'resource', 'resource_directive']  condition=baseline  rounds=10
+  output=tests/results/rq2_trials.jsonl  total_cells=69
+==========================================================================================
+[1/69] model=claude-sonnet-4-20250514  channel=instructions
+  (all trials already complete — skipped)
+[2/69] model=claude-sonnet-4-20250514  channel=resource
+  (all trials already complete — skipped)
+[3/69] model=claude-sonnet-4-20250514  channel=resource_directive
+  (all trials already complete — skipped)
+[4/69] model=claude-opus-4-20250514  channel=instructions
+  (all trials already complete — skipped)
+[5/69] model=claude-opus-4-20250514  channel=resource
+  (all trials already complete — skipped)
+[6/69] model=claude-opus-4-20250514  channel=resource_directive
+  (all trials already complete — skipped)
+[7/69] model=claude-opus-4-1-20250805  channel=instructions
+  (all trials already complete — skipped)
+[8/69] model=claude-opus-4-1-20250805  channel=resource
+  (all trials already complete — skipped)
+[9/69] model=claude-opus-4-1-20250805  channel=resource_directive
+  (all trials already complete — skipped)
+[10/69] model=claude-sonnet-4-5-20250929  channel=instructions
+  (all trials already complete — skipped)
+[11/69] model=claude-sonnet-4-5-20250929  channel=resource
+  (all trials already complete — skipped)
+[12/69] model=claude-sonnet-4-5-20250929  channel=resource_directive
+  (all trials already complete — skipped)
+[13/69] model=claude-haiku-4-5-20251001  channel=instructions
+  (all trials already complete — skipped)
+[14/69] model=claude-haiku-4-5-20251001  channel=resource
+  (all trials already complete — skipped)
+[15/69] model=claude-haiku-4-5-20251001  channel=resource_directive
+  (all trials already complete — skipped)
+[16/69] model=claude-opus-4-5-20251101  channel=instructions
+  (all trials already complete — skipped)
+[17/69] model=claude-opus-4-5-20251101  channel=resource
+  (all trials already complete — skipped)
+[18/69] model=claude-opus-4-5-20251101  channel=resource_directive
+  (all trials already complete — skipped)
+[19/69] model=claude-sonnet-4-6  channel=instructions
+  (all trials already complete — skipped)
+[20/69] model=claude-sonnet-4-6  channel=resource
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q4/006            EMBED         3255ms  2762in/182out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q4/007            EMBED         3874ms  2762in/219out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q4/008            EMBED         3628ms  2762in/217out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q4/009            EMBED         3781ms  2762in/202out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/000            EMBED         3005ms  2759in/193out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/001            SEARCH        2511ms  2759in/154out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/002            EMBED         4352ms  2759in/212out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/003            EMBED         3137ms  2759in/193out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/004            EMBED         4150ms  2759in/198out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/005            EMBED         3464ms  2759in/200out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/006            EMBED         3048ms  2759in/196out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/007            EMBED         2885ms  2759in/167out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/008            EMBED         3672ms  2759in/193out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/009            EMBED         3373ms  2759in/204out
+[21/69] model=claude-sonnet-4-6  channel=resource_directive
+  (all trials already complete — skipped)
+[22/69] model=claude-opus-4-6  channel=instructions
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/000          EMBED         2837ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/001          EMBED         2673ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/002          EMBED         2695ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/003          EMBED         2566ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/004          EMBED         2513ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/005          EMBED         3541ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/006          EMBED         2632ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/007          EMBED         4725ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/008          EMBED         2495ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/009          EMBED         2405ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/000          EMBED         3209ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/001          EMBED         2673ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/002          EMBED         2717ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/003          EMBED         3308ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/004          EMBED         3187ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/005          EMBED         2686ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/006          EMBED         2414ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/007          EMBED         2851ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/008          EMBED         2670ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/009          EMBED         2607ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/000          EMBED         2558ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/001          EMBED         2510ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/002          EMBED         7258ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/003          EMBED         2852ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/004          EMBED         3216ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/005          EMBED         2762ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/006          EMBED         5156ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/007          EMBED         3573ms  2276in/171out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/008          EMBED         2632ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/009          EMBED         3180ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/000          EMBED         3817ms  2279in/177out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/001          EMBED         3396ms  2279in/177out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/002          EMBED         3825ms  2279in/177out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/003          EMBED         3563ms  2279in/177out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/004          EMBED         2575ms  2279in/99out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/005          EMBED         4040ms  2279in/177out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/006          EMBED         3515ms  2279in/177out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/007          EMBED         3659ms  2279in/177out[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/008          EMBED         4370ms  2279in/177out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/009          EMBED         5870ms  2279in/99out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/000          EMBED         4491ms  2276in/184out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/001          EMBED         3788ms  2276in/184out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/002          EMBED         3628ms  2276in/184out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/003          EMBED         3860ms  2276in/184out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/004          EMBED         3716ms  2276in/184out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/005          EMBED         4013ms  2276in/184out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/006          EMBED         3948ms  2276in/184out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/007          EMBED         7412ms  2276in/184out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/008          EMBED         3693ms  2276in/184out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/009          EMBED         3514ms  2276in/184out
+[23/69] model=claude-opus-4-6  channel=resource
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/000              EMBED         3040ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/001              EMBED         3632ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/002              EMBED         2946ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/003              EMBED         2810ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/004              EMBED         5568ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/005              EMBED         2811ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/006              EMBED         2398ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/007              EMBED         2632ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/008              EMBED         5393ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/009              EMBED         2444ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/000              EMBED         2573ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/001              EMBED         2790ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/002              EMBED         2718ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/003              EMBED         2829ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/004              EMBED         2871ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/005              EMBED         2712ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/006              EMBED         2581ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/007              EMBED         2748ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/008              EMBED         3070ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/009              EMBED         2697ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/000              EMBED         2256ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/001              EMBED         2429ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/002              EMBED         2461ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/003              EMBED         2649ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/004              EMBED         2531ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/005              EMBED         2564ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/006              EMBED         2805ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/007              EMBED         2742ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/008              EMBED         2610ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/009              EMBED         2133ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/000              EMBED         3592ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/001              EMBED         2660ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/002              EMBED         6344ms  2939in/99out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/003              EMBED         2802ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/004              EMBED         2815ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/005              EMBED         2717ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/006              EMBED         2740ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/007              EMBED         5219ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/008              EMBED         2812ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/009              EMBED         2699ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/000              EMBED         3691ms  2936in/170out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/001              EMBED         3109ms  2936in/116out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/002              EMBED         3516ms  2936in/170out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/003              EMBED         6562ms  2936in/116out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/004              EMBED         3666ms  2936in/170out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/005              EMBED         2942ms  2936in/116out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/006              EMBED         2986ms  2936in/116out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/007              EMBED         3632ms  2936in/170out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/008              EMBED         3414ms  2936in/116out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/009              EMBED         2864ms  2936in/116out
+[24/69] model=claude-opus-4-6  channel=resource_directive
+  (all trials already complete — skipped)
+[25/69] model=gemini-2.5-flash  channel=instructions
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/001         SEARCH        2745ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/002         EMBED         3074ms  1216in/31out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/003         EMBED         1700ms  1216in/31out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/004         EMBED         1456ms  1216in/31out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/005         SEARCH        3066ms  1216in/22out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/006         SEARCH        1700ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/007         SEARCH        3225ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/008         EMBED         1483ms  1216in/31out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/009         EMBED         2085ms  1216in/49out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/001         SEARCH        1877ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/002         SEARCH        3398ms  1216in/54out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/003         SEARCH        2191ms  1216in/17out[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/004         SEARCH        3281ms  1216in/22out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/005         EMBED         1588ms  1216in/31out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/006         SEARCH        3498ms  1216in/22out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/007         SEARCH        1967ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/008         SEARCH        3432ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/009         SEARCH        2885ms  1216in/22out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/001         EMBED         1438ms  1218in/31out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/002         SEARCH        1936ms  1218in/19out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/003         SEARCH        2386ms  1218in/19out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/004         SEARCH        1892ms  1218in/19out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/005         SEARCH        3822ms  1218in/19out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/006         SEARCH        2142ms  1218in/19out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/007         SEARCH        2947ms  1218in/19out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/008         SEARCH        3798ms  1218in/19out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/009         SEARCH        1946ms  1218in/19out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q4/001         SEARCH        2648ms  1219in/20out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q4/002         SEARCH        2579ms  1219in/20out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q4/003         SEARCH        1807ms  1219in/20out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q4/004         SEARCH        1365ms  1219in/20out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q4/005         EMBED         2490ms  1219in/56out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q4/006         EMBED         1464ms  1219in/31out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q4/007         SEARCH        3749ms  1219in/57out
+[26/69] model=gemini-2.5-flash  channel=resource
+  (all trials already complete — skipped)
+[27/69] model=gemini-2.5-flash  channel=resource_directive
+  (all trials already complete — skipped)
+[28/69] model=gemini-2.5-pro  channel=instructions
+  (all trials already complete — skipped)
+[29/69] model=gemini-2.5-pro  channel=resource
+  (all trials already complete — skipped)
+[30/69] model=gemini-2.5-pro  channel=resource_directive
+  (all trials already complete — skipped)
+[31/69] model=gemini-3-flash-preview  channel=instructions
+  (all trials already complete — skipped)
+[32/69] model=gemini-3-flash-preview  channel=resource
+  (all trials already complete — skipped)
+[33/69] model=gemini-3-flash-preview  channel=resource_directive
+  (all trials already complete — skipped)
+[34/69] model=gemini-3-pro-preview  channel=instructions
+  (all trials already complete — skipped)
+[35/69] model=gemini-3-pro-preview  channel=resource
+  (all trials already complete — skipped)
+[36/69] model=gemini-3-pro-preview  channel=resource_directive
+  (all trials already complete — skipped)
+[37/69] model=gemini-3.1-pro-preview  channel=instructions
+  (all trials already complete — skipped)
+[38/69] model=gemini-3.1-pro-preview  channel=resource
+  (all trials already complete — skipped)
+[39/69] model=gemini-3.1-pro-preview  channel=resource_directive
+  (all trials already complete — skipped)
+[40/69] model=gpt-4o-mini  channel=instructions
+  (all trials already complete — skipped)
+[41/69] model=gpt-4o-mini  channel=resource
+  (all trials already complete — skipped)
+[42/69] model=gpt-4o-mini  channel=resource_directive
+  (all trials already complete — skipped)
+[43/69] model=gpt-4.1-nano  channel=instructions
+  (all trials already complete — skipped)
+[44/69] model=gpt-4.1-nano  channel=resource
+  (all trials already complete — skipped)
+[45/69] model=gpt-4.1-nano  channel=resource_directive
+  (all trials already complete — skipped)
+[46/69] model=gpt-4.1-mini  channel=instructions
+  (all trials already complete — skipped)
+[47/69] model=gpt-4.1-mini  channel=resource
+  (all trials already complete — skipped)
+[48/69] model=gpt-4.1-mini  channel=resource_directive
+  (all trials already complete — skipped)
+[49/69] model=gpt-4.1  channel=instructions
+  (all trials already complete — skipped)
+[50/69] model=gpt-4.1  channel=resource
+  (all trials already complete — skipped)
+[51/69] model=gpt-4.1  channel=resource_directive
+  (all trials already complete — skipped)
+[52/69] model=gpt-5-nano  channel=instructions
+  (all trials already complete — skipped)
+[53/69] model=gpt-5-nano  channel=resource
+  (all trials already complete — skipped)
+[54/69] model=gpt-5-nano  channel=resource_directive
+  (all trials already complete — skipped)
+[55/69] model=gpt-5-mini  channel=instructions
+  (all trials already complete — skipped)
+[56/69] model=gpt-5-mini  channel=resource
+  (all trials already complete — skipped)
+[57/69] model=gpt-5-mini  channel=resource_directive
+  (all trials already complete — skipped)
+[58/69] model=gpt-5  channel=instructions
+  (all trials already complete — skipped)
+[59/69] model=gpt-5  channel=resource
+  (all trials already complete — skipped)
+[60/69] model=gpt-5  channel=resource_directive
+  (all trials already complete — skipped)
+[61/69] model=gpt-5.1  channel=instructions
+  (all trials already complete — skipped)
+[62/69] model=gpt-5.1  channel=resource
+  (all trials already complete — skipped)
+[63/69] model=gpt-5.1  channel=resource_directive
+  (all trials already complete — skipped)
+[64/69] model=gpt-5.2  channel=instructions
+  (all trials already complete — skipped)
+[65/69] model=gpt-5.2  channel=resource
+  (all trials already complete — skipped)
+[66/69] model=gpt-5.2  channel=resource_directive
+  (all trials already complete — skipped)
+[67/69] model=gpt-5.4  channel=instructions
+  (all trials already complete — skipped)
+[68/69] model=gpt-5.4  channel=resource
+  (all trials already complete — skipped)
+[69/69] model=gpt-5.4  channel=resource_directive
+  (all trials already complete — skipped)

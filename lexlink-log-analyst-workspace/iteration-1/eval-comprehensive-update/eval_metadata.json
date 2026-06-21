@@ -1,0 +1,6 @@
+{
+  "eval_id": 2,
+  "eval_name": "comprehensive-report-update",
+  "prompt": "전체 기간 종합 분석 리포트를 최신 데이터로 업데이트해줘. LOG_ANALYSIS_REPORT_COMPREHENSIVE.md를 갱신하면 돼.",
+  "assertions": []
+}

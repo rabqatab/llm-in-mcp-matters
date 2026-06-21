@@ -1,0 +1,45 @@
+[project]
+name = "llm-in-mcp-matters"
+version = "0.1.0"
+description = "Research code for 'LLM in MCP Matters: Measuring Inefficient Capability Utilization Driven by LLMs' (AgentSearch @ SIGIR 2026)"
+authors = [
+    {name = "Minhan Cho", email = "mh.cho@alphabridge.co.kr"}
+]
+requires-python = ">=3.10"
+dependencies = [
+    # The LexLink MCP server is the seed testbed; verify_seed_ids.py imports it
+    # directly against the live Korean law API.
+    "lexlink @ git+https://github.com/rabqatab/LexLink-ko-mcp.git",
+
+    # MCP harness + stub servers
+    "mcp>=1.26.0",
+    "pydantic>=2.0.0",
+    "httpx>=0.27.0",
+    "python-dotenv>=1.0.0",
+
+    # Client LLM SDKs (Claude / Gemini / GPT callers)
+    "anthropic>=0.84.0",
+    "google-generativeai>=0.8.5",
+    "openai>=2.31.0",
+
+    # Analysis + figures
+    "numpy>=1.26.0",
+    "scipy>=1.11.0",
+    "matplotlib>=3.8.0",
+    "seaborn>=0.13.0",
+
+    # Notebook / report rendering (log-analyst workspace)
+    "nbformat>=5.10.4",
+    "nbconvert>=7.17.0",
+    "playwright>=1.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]

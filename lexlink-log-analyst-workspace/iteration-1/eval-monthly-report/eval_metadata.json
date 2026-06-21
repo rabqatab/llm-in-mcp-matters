@@ -1,0 +1,67 @@
+{
+  "eval_id": 1,
+  "eval_name": "monthly-report-march",
+  "prompt": "3월 로그 분석 리포트 만들어줘. 로그 동기화부터 시작해서 docs/private/log_analysis/에 저장해줘.",
+  "assertions": [
+    {
+      "id": "report-exists",
+      "text": "Report file was saved to docs/private/log_analysis/2026-03.md",
+      "type": "file_exists"
+    },
+    {
+      "id": "has-daily-traffic",
+      "text": "Report contains a daily traffic summary table with per-day breakdown",
+      "type": "content_check"
+    },
+    {
+      "id": "has-tool-usage",
+      "text": "Report contains tool usage statistics with all 26 tools categorized",
+      "type": "content_check"
+    },
+    {
+      "id": "has-semantic-topics",
+      "text": "Report contains semantic query topic clustering by Korean legal domain (e.g., 개인정보 보호법, 전자금융거래법)",
+      "type": "content_check"
+    },
+    {
+      "id": "has-session-narratives",
+      "text": "Report contains narrative descriptions of notable research sessions (not just session IDs or counts)",
+      "type": "content_check"
+    },
+    {
+      "id": "has-tool-chain",
+      "text": "Report includes tool chain/transition analysis showing what tools users call after each tool",
+      "type": "content_check"
+    },
+    {
+      "id": "has-domain-cooccurrence",
+      "text": "Report includes domain co-occurrence analysis showing which legal domains are researched together",
+      "type": "content_check"
+    },
+    {
+      "id": "has-regulatory-weather",
+      "text": "Report includes a 'regulatory weather report' or trend analysis with hot/rising/cooling topics",
+      "type": "content_check"
+    },
+    {
+      "id": "has-user-personas",
+      "text": "Report includes user persona or behavior archetype analysis",
+      "type": "content_check"
+    },
+    {
+      "id": "has-story-of-month",
+      "text": "Report includes a narrative 'story of the month' — a detailed reconstruction of the most interesting research session",
+      "type": "content_check"
+    },
+    {
+      "id": "accurate-metrics",
+      "text": "Key metrics match ground truth: 2,975 tool calls, ~21,543 entries, 1,066 unique queries (within 5% tolerance)",
+      "type": "accuracy_check"
+    },
+    {
+      "id": "used-extract-script",
+      "text": "The agent used the extract_data.py script rather than manually parsing all log files",
+      "type": "process_check"
+    }
+  ]
+}

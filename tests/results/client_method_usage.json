@@ -1,0 +1,1225 @@
+{
+  "generated": "2026-03-05T14:54:59.721436",
+  "production": {
+    "files_processed": 64,
+    "entries_processed": 105823,
+    "session_count": 3137,
+    "clients": {
+      "Anthropic": {
+        "source": "production",
+        "session_count": 456,
+        "method_counts": {
+          "tools/list": 422,
+          "resources/list": 421,
+          "prompts/list": 427,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 0
+        },
+        "method_rates": {
+          "tools/list": 92.5,
+          "resources/list": 92.3,
+          "prompts/list": 93.6,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 0.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "prompts/list",
+              "resources/list"
+            ],
+            "count": 72,
+            "pct": 15.8
+          },
+          {
+            "sequence": [
+              "initialize",
+              "resources/list",
+              "prompts/list",
+              "tools/list"
+            ],
+            "count": 69,
+            "pct": 15.1
+          },
+          {
+            "sequence": [
+              "initialize",
+              "prompts/list",
+              "resources/list",
+              "tools/list"
+            ],
+            "count": 64,
+            "pct": 14.0
+          }
+        ]
+      },
+      "Anthropic/ClaudeAI": {
+        "source": "production",
+        "session_count": 121,
+        "method_counts": {
+          "tools/list": 116,
+          "resources/list": 58,
+          "prompts/list": 78,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 5
+        },
+        "method_rates": {
+          "tools/list": 95.9,
+          "resources/list": 47.9,
+          "prompts/list": 64.5,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 4.1
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list"
+            ],
+            "count": 36,
+            "pct": 29.8
+          },
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "prompts/list",
+              "resources/list"
+            ],
+            "count": 12,
+            "pct": 9.9
+          },
+          {
+            "sequence": [
+              "initialize",
+              "prompts/list",
+              "tools/list",
+              "resources/list"
+            ],
+            "count": 10,
+            "pct": 8.3
+          }
+        ]
+      },
+      "Anthropic/Toolbox": {
+        "source": "production",
+        "session_count": 2,
+        "method_counts": {
+          "tools/list": 2,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 0
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 0.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list"
+            ],
+            "count": 2,
+            "pct": 100.0
+          }
+        ]
+      },
+      "PlayMCP": {
+        "source": "production",
+        "session_count": 1582,
+        "method_counts": {
+          "tools/list": 22,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 17
+        },
+        "method_rates": {
+          "tools/list": 1.4,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 1.1
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize"
+            ],
+            "count": 1560,
+            "pct": 98.6
+          },
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "tools/call"
+            ],
+            "count": 17,
+            "pct": 1.1
+          },
+          {
+            "sequence": [
+              "initialize",
+              "tools/list"
+            ],
+            "count": 5,
+            "pct": 0.3
+          }
+        ]
+      },
+      "claude-ai": {
+        "source": "production",
+        "session_count": 26,
+        "method_counts": {
+          "tools/list": 26,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 0
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 0.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list"
+            ],
+            "count": 26,
+            "pct": 100.0
+          }
+        ]
+      },
+      "claude-ai (via mcp-remote 0.1.37)": {
+        "source": "production",
+        "session_count": 23,
+        "method_counts": {
+          "tools/list": 23,
+          "resources/list": 23,
+          "prompts/list": 23,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 0
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 100.0,
+          "prompts/list": 100.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 0.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "resources/list",
+              "prompts/list"
+            ],
+            "count": 7,
+            "pct": 30.4
+          },
+          {
+            "sequence": [
+              "initialize",
+              "prompts/list",
+              "resources/list",
+              "tools/list"
+            ],
+            "count": 6,
+            "pct": 26.1
+          },
+          {
+            "sequence": [
+              "initialize",
+              "resources/list",
+              "prompts/list",
+              "tools/list"
+            ],
+            "count": 5,
+            "pct": 21.7
+          }
+        ]
+      },
+      "cursor-vscode": {
+        "source": "production",
+        "session_count": 191,
+        "method_counts": {
+          "tools/list": 183,
+          "resources/list": 10,
+          "prompts/list": 10,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 181
+        },
+        "method_rates": {
+          "tools/list": 95.8,
+          "resources/list": 5.2,
+          "prompts/list": 5.2,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 94.8
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/call",
+              "tools/list"
+            ],
+            "count": 173,
+            "pct": 90.6
+          },
+          {
+            "sequence": [
+              "initialize",
+              "tools/call"
+            ],
+            "count": 8,
+            "pct": 4.2
+          },
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "resources/list",
+              "prompts/list"
+            ],
+            "count": 5,
+            "pct": 2.6
+          }
+        ]
+      },
+      "gemini-mcp-client (via mcp-remote 0.1.37)": {
+        "source": "production",
+        "session_count": 1,
+        "method_counts": {
+          "tools/list": 1,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 0
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 0.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list"
+            ],
+            "count": 1,
+            "pct": 100.0
+          }
+        ]
+      },
+      "gitmc-org-mcp-scanner": {
+        "source": "production",
+        "session_count": 2,
+        "method_counts": {
+          "tools/list": 2,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 0
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 0.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list"
+            ],
+            "count": 2,
+            "pct": 100.0
+          }
+        ]
+      },
+      "inspector-client": {
+        "source": "production",
+        "session_count": 1,
+        "method_counts": {
+          "tools/list": 0,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 0
+        },
+        "method_rates": {
+          "tools/list": 0.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 0.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize"
+            ],
+            "count": 1,
+            "pct": 100.0
+          }
+        ]
+      },
+      "mcp": {
+        "source": "production",
+        "session_count": 96,
+        "method_counts": {
+          "tools/list": 96,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 83
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 86.5
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/call",
+              "tools/list"
+            ],
+            "count": 81,
+            "pct": 84.4
+          },
+          {
+            "sequence": [
+              "initialize",
+              "tools/list"
+            ],
+            "count": 13,
+            "pct": 13.5
+          },
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "tools/call"
+            ],
+            "count": 2,
+            "pct": 2.1
+          }
+        ]
+      },
+      "mcp-gateway": {
+        "source": "production",
+        "session_count": 166,
+        "method_counts": {
+          "tools/list": 69,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 4
+        },
+        "method_rates": {
+          "tools/list": 41.6,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 2.4
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize"
+            ],
+            "count": 93,
+            "pct": 56.0
+          },
+          {
+            "sequence": [
+              "initialize",
+              "tools/list"
+            ],
+            "count": 69,
+            "pct": 41.6
+          },
+          {
+            "sequence": [
+              "initialize",
+              "tools/call"
+            ],
+            "count": 4,
+            "pct": 2.4
+          }
+        ]
+      },
+      "mcp-remote-fallback-test": {
+        "source": "production",
+        "session_count": 41,
+        "method_counts": {
+          "tools/list": 0,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 0
+        },
+        "method_rates": {
+          "tools/list": 0.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 0.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize"
+            ],
+            "count": 41,
+            "pct": 100.0
+          }
+        ]
+      },
+      "mcp-streaming-test": {
+        "source": "production",
+        "session_count": 1,
+        "method_counts": {
+          "tools/list": 1,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 1
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 100.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "tools/call"
+            ],
+            "count": 1,
+            "pct": 100.0
+          }
+        ]
+      },
+      "openai-mcp": {
+        "source": "production",
+        "session_count": 14,
+        "method_counts": {
+          "tools/list": 0,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 14
+        },
+        "method_rates": {
+          "tools/list": 0.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 100.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/call"
+            ],
+            "count": 14,
+            "pct": 100.0
+          }
+        ]
+      },
+      "openai-mcp (ChatGPT)": {
+        "source": "production",
+        "session_count": 2,
+        "method_counts": {
+          "tools/list": 1,
+          "resources/list": 1,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 0
+        },
+        "method_rates": {
+          "tools/list": 50.0,
+          "resources/list": 50.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 0.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list"
+            ],
+            "count": 1,
+            "pct": 50.0
+          },
+          {
+            "sequence": [
+              "initialize",
+              "resources/list"
+            ],
+            "count": 1,
+            "pct": 50.0
+          }
+        ]
+      },
+      "sheet-add-in": {
+        "source": "production",
+        "session_count": 11,
+        "method_counts": {
+          "tools/list": 7,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 3
+        },
+        "method_rates": {
+          "tools/list": 63.6,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 27.3
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list"
+            ],
+            "count": 4,
+            "pct": 36.4
+          },
+          {
+            "sequence": [
+              "initialize"
+            ],
+            "count": 4,
+            "pct": 36.4
+          },
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "tools/call"
+            ],
+            "count": 3,
+            "pct": 27.3
+          }
+        ]
+      },
+      "smithery-host": {
+        "source": "production",
+        "session_count": 7,
+        "method_counts": {
+          "tools/list": 3,
+          "resources/list": 1,
+          "prompts/list": 1,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 2
+        },
+        "method_rates": {
+          "tools/list": 42.9,
+          "resources/list": 14.3,
+          "prompts/list": 14.3,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 28.6
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize"
+            ],
+            "count": 4,
+            "pct": 57.1
+          },
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "tools/call"
+            ],
+            "count": 2,
+            "pct": 28.6
+          },
+          {
+            "sequence": [
+              "initialize",
+              "prompts/list",
+              "resources/list",
+              "tools/list"
+            ],
+            "count": 1,
+            "pct": 14.3
+          }
+        ]
+      },
+      "smithery-registry": {
+        "source": "production",
+        "session_count": 1,
+        "method_counts": {
+          "tools/list": 0,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 0
+        },
+        "method_rates": {
+          "tools/list": 0.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 0.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize"
+            ],
+            "count": 1,
+            "pct": 100.0
+          }
+        ]
+      },
+      "test-mcp-client (via mcp-remote 0.1.37)": {
+        "source": "production",
+        "session_count": 1,
+        "method_counts": {
+          "tools/list": 1,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 1
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 100.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "tools/call"
+            ],
+            "count": 1,
+            "pct": 100.0
+          }
+        ]
+      },
+      "unknown": {
+        "source": "production",
+        "session_count": 391,
+        "method_counts": {
+          "tools/list": 175,
+          "resources/list": 10,
+          "prompts/list": 11,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 261
+        },
+        "method_rates": {
+          "tools/list": 44.8,
+          "resources/list": 2.6,
+          "prompts/list": 2.8,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 66.8
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/call",
+              "tools/list"
+            ],
+            "count": 158,
+            "pct": 40.4
+          },
+          {
+            "sequence": [
+              "initialize"
+            ],
+            "count": 116,
+            "pct": 29.7
+          },
+          {
+            "sequence": [
+              "initialize",
+              "tools/call"
+            ],
+            "count": 100,
+            "pct": 25.6
+          }
+        ]
+      },
+      "validator": {
+        "source": "production",
+        "session_count": 1,
+        "method_counts": {
+          "tools/list": 1,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 0
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 0.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list"
+            ],
+            "count": 1,
+            "pct": 100.0
+          }
+        ]
+      }
+    }
+  },
+  "controlled": {
+    "session_count": 550,
+    "clients": {
+      "Anthropic": {
+        "source": "controlled",
+        "session_count": 50,
+        "method_counts": {
+          "tools/list": 50,
+          "resources/list": 50,
+          "prompts/list": 50,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 50
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 100.0,
+          "prompts/list": 100.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 100.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "resources/list",
+              "prompts/list",
+              "tools/call"
+            ],
+            "count": 50,
+            "pct": 100.0
+          }
+        ],
+        "error_count": 0
+      },
+      "Claude-User": {
+        "source": "controlled",
+        "session_count": 50,
+        "method_counts": {
+          "tools/list": 50,
+          "resources/list": 50,
+          "prompts/list": 50,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 50
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 100.0,
+          "prompts/list": 100.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 100.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "resources/list",
+              "prompts/list",
+              "tools/call"
+            ],
+            "count": 50,
+            "pct": 100.0
+          }
+        ],
+        "error_count": 0
+      },
+      "PlayMCP": {
+        "source": "controlled",
+        "session_count": 50,
+        "method_counts": {
+          "tools/list": 50,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 50
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 100.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "tools/call"
+            ],
+            "count": 50,
+            "pct": 100.0
+          }
+        ],
+        "error_count": 0
+      },
+      "cline": {
+        "source": "controlled",
+        "session_count": 50,
+        "method_counts": {
+          "tools/list": 50,
+          "resources/list": 50,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 50
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 100.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 100.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "resources/list",
+              "tools/call"
+            ],
+            "count": 50,
+            "pct": 100.0
+          }
+        ],
+        "error_count": 0
+      },
+      "continue-dev": {
+        "source": "controlled",
+        "session_count": 50,
+        "method_counts": {
+          "tools/list": 50,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 50
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 100.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "tools/call"
+            ],
+            "count": 50,
+            "pct": 100.0
+          }
+        ],
+        "error_count": 0
+      },
+      "copilot-mcp": {
+        "source": "controlled",
+        "session_count": 50,
+        "method_counts": {
+          "tools/list": 50,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 50
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 100.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "tools/call"
+            ],
+            "count": 50,
+            "pct": 100.0
+          }
+        ],
+        "error_count": 0
+      },
+      "cursor-vscode": {
+        "source": "controlled",
+        "session_count": 50,
+        "method_counts": {
+          "tools/list": 50,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 50
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 100.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "tools/call"
+            ],
+            "count": 50,
+            "pct": 100.0
+          }
+        ],
+        "error_count": 0
+      },
+      "mcp-baseline-full": {
+        "source": "controlled",
+        "session_count": 50,
+        "method_counts": {
+          "tools/list": 50,
+          "resources/list": 50,
+          "prompts/list": 50,
+          "resources/read": 50,
+          "prompts/get": 50,
+          "tools/call": 50
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 100.0,
+          "prompts/list": 100.0,
+          "resources/read": 100.0,
+          "prompts/get": 100.0,
+          "tools/call": 100.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "resources/list",
+              "prompts/list",
+              "resources/read",
+              "prompts/get",
+              "tools/call"
+            ],
+            "count": 50,
+            "pct": 100.0
+          }
+        ],
+        "error_count": 0
+      },
+      "openai-mcp": {
+        "source": "controlled",
+        "session_count": 50,
+        "method_counts": {
+          "tools/list": 50,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 50
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 100.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "tools/call"
+            ],
+            "count": 50,
+            "pct": 100.0
+          }
+        ],
+        "error_count": 0
+      },
+      "windsurf": {
+        "source": "controlled",
+        "session_count": 50,
+        "method_counts": {
+          "tools/list": 50,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 50
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 100.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "tools/call"
+            ],
+            "count": 50,
+            "pct": 100.0
+          }
+        ],
+        "error_count": 0
+      },
+      "zed-editor": {
+        "source": "controlled",
+        "session_count": 50,
+        "method_counts": {
+          "tools/list": 50,
+          "resources/list": 0,
+          "prompts/list": 0,
+          "resources/read": 0,
+          "prompts/get": 0,
+          "tools/call": 50
+        },
+        "method_rates": {
+          "tools/list": 100.0,
+          "resources/list": 0.0,
+          "prompts/list": 0.0,
+          "resources/read": 0.0,
+          "prompts/get": 0.0,
+          "tools/call": 100.0
+        },
+        "sequences": [
+          {
+            "sequence": [
+              "initialize",
+              "tools/list",
+              "tools/call"
+            ],
+            "count": 50,
+            "pct": 100.0
+          }
+        ],
+        "error_count": 0
+      }
+    }
+  }
+}

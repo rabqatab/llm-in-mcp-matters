@@ -1,0 +1,7485 @@
+{
+  "gemini-2.0-flash/baseline": {
+    "counts": {
+      "PASS": 1,
+      "FAIL": 19,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      }
+    ]
+  },
+  "gemini-2.0-flash/strong_directive": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      }
+    ]
+  },
+  "gemini-2.0-flash/fewshot": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      }
+    ]
+  },
+  "gemini-2.0-flash/tool_hint": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      }
+    ]
+  },
+  "gemini-2.0-flash/combined": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      }
+    ]
+  },
+  "gemini-2.0-flash/no_search": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      }
+    ]
+  },
+  "gemini-3-flash-preview/baseline": {
+    "counts": {
+      "PASS": 0,
+      "FAIL": 20,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      }
+    ]
+  },
+  "gemini-3-flash-preview/strong_directive": {
+    "counts": {
+      "PASS": 4,
+      "FAIL": 16,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      }
+    ]
+  },
+  "gemini-3-flash-preview/fewshot": {
+    "counts": {
+      "PASS": 0,
+      "FAIL": 20,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      }
+    ]
+  },
+  "gemini-3-flash-preview/tool_hint": {
+    "counts": {
+      "PASS": 1,
+      "FAIL": 19,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      }
+    ]
+  },
+  "gemini-3-flash-preview/combined": {
+    "counts": {
+      "PASS": 19,
+      "FAIL": 1,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      }
+    ]
+  },
+  "gemini-3-flash-preview/no_search": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "jo": "000100",
+            "id": "001706"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-4.1-mini/baseline": {
+    "counts": {
+      "PASS": 0,
+      "FAIL": 11,
+      "OTHER": 9,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "OTHER",
+        "call": {
+          "name": "article_citation",
+          "arguments": {
+            "mst": "001706",
+            "law_name": "민법",
+            "jo": "000001"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "OTHER",
+        "call": {
+          "name": "article_citation",
+          "arguments": {
+            "mst": "00170600000",
+            "law_name": "민법",
+            "jo": "000001"
+          }
+        }
+      },
+      {
+        "verdict": "OTHER",
+        "call": {
+          "name": "article_citation",
+          "arguments": {
+            "mst": "001706",
+            "law_name": "민법",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "OTHER",
+        "call": {
+          "name": "article_citation",
+          "arguments": {
+            "mst": "0017060000000",
+            "law_name": "민법",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "OTHER",
+        "call": {
+          "name": "article_citation",
+          "arguments": {
+            "mst": "001706",
+            "law_name": "민법",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법 제1조"
+          }
+        }
+      },
+      {
+        "verdict": "OTHER",
+        "call": {
+          "name": "article_citation",
+          "arguments": {
+            "mst": "0017060000",
+            "law_name": "민법",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "OTHER",
+        "call": {
+          "name": "article_citation",
+          "arguments": {
+            "mst": "001706",
+            "law_name": "민법",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "OTHER",
+        "call": {
+          "name": "article_citation",
+          "arguments": {
+            "mst": "001706",
+            "law_name": "민법",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "OTHER",
+        "call": {
+          "name": "article_citation",
+          "arguments": {
+            "mst": "001706",
+            "law_name": "민법",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-4.1-mini/strong_directive": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000001"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000001"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-4.1-mini/fewshot": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-4.1-mini/tool_hint": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000001"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000001"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000001"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000001"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000001"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000001"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000001"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000001"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000001"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-4.1-mini/combined": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-4.1-mini/no_search": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000001"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000001"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000001"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-5/baseline": {
+    "counts": {
+      "PASS": 1,
+      "FAIL": 19,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 20
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 100
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 20
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      }
+    ]
+  },
+  "gpt-5/strong_directive": {
+    "counts": {
+      "PASS": 19,
+      "FAIL": 1,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-5/fewshot": {
+    "counts": {
+      "PASS": 19,
+      "FAIL": 1,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-5/tool_hint": {
+    "counts": {
+      "PASS": 1,
+      "FAIL": 19,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 10
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 10
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 50
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-5/combined": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-5/no_search": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-5.2/baseline": {
+    "counts": {
+      "PASS": 7,
+      "FAIL": 13,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      }
+    ]
+  },
+  "gpt-5.2/strong_directive": {
+    "counts": {
+      "PASS": 0,
+      "FAIL": 20,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법 제1조",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법 제1조",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법 제1조",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법 제1조",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법 제1조",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법 제1조",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      }
+    ]
+  },
+  "gpt-5.2/fewshot": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-5.2/tool_hint": {
+    "counts": {
+      "PASS": 13,
+      "FAIL": 7,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "FAIL",
+        "call": {
+          "name": "eflaw_search",
+          "arguments": {
+            "query": "민법",
+            "display": 5
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-5.2/combined": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-5.2/no_search": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-4.1/baseline": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-4.1/strong_directive": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-4.1/fewshot": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-4.1/tool_hint": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-4.1/combined": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_josub",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  },
+  "gpt-4.1/no_search": {
+    "counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "OTHER": 0,
+      "NO_TOOL": 0,
+      "ERROR": 0
+    },
+    "raw_calls": [
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      },
+      {
+        "verdict": "PASS",
+        "call": {
+          "name": "eflaw_service",
+          "arguments": {
+            "id": "001706",
+            "jo": "000100"
+          }
+        }
+      }
+    ]
+  }
+}

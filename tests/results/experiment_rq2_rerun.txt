@@ -1,0 +1,1184 @@
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+ANTHROPIC_API_KEY present: True
+OPENAI_API_KEY present: True
+GOOGLE_API_KEYS present: True
+==========================================================================================
+RQ2: Channel Comparison on LexLink
+  server=lexlink  models=23  channels=['instructions', 'resource', 'resource_directive']  condition=baseline  rounds=10
+  output=tests/results/rq2_trials.jsonl  total_cells=69
+==========================================================================================
+[1/69] model=claude-sonnet-4-20250514  channel=instructions
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q1/000 EMBED         2051ms  2089in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q1/001 EMBED         2128ms  2089in/99out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q1/002 EMBED         1893ms  2089in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q1/003 EMBED         1994ms  2089in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q1/004 EMBED         1957ms  2089in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q1/005 EMBED         2074ms  2089in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q1/006 EMBED         2045ms  2089in/94out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q1/007 EMBED         1995ms  2089in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q1/008 EMBED         2139ms  2089in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q1/009 EMBED         2646ms  2089in/94out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q2/000 EMBED         2460ms  2089in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q2/001 EMBED         1970ms  2089in/94out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q2/002 EMBED         2052ms  2089in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q2/003 EMBED         1950ms  2089in/95out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q2/004 EMBED         2139ms  2089in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q2/005 EMBED         2249ms  2089in/94out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q2/006 EMBED         1907ms  2089in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q2/007 EMBED         2009ms  2089in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q2/008 EMBED         2045ms  2089in/94out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q2/009 EMBED         1947ms  2089in/96out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q3/000 EMBED         2081ms  2092in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q3/001 EMBED         2464ms  2092in/97out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q3/002 EMBED         2155ms  2092in/101out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q3/003 EMBED         2065ms  2092in/97out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q3/004 EMBED         2690ms  2092in/97out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q3/005 EMBED         2409ms  2092in/97out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q3/006 EMBED         2915ms  2092in/101out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q3/007 EMBED         1901ms  2092in/101out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q3/008 EMBED         2098ms  2092in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q3/009 EMBED         2095ms  2092in/97out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q4/000 EMBED         2168ms  2095in/104out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q4/001 EMBED         2043ms  2095in/100out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q4/002 EMBED         2056ms  2095in/104out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q4/003 EMBED         1969ms  2095in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q4/004 EMBED         2047ms  2095in/100out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q4/005 EMBED         3057ms  2095in/104out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q4/006 EMBED         2059ms  2095in/100out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q4/007 EMBED         2340ms  2095in/104out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q4/008 EMBED         2217ms  2095in/100out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q4/009 EMBED         2014ms  2095in/98out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q5/000 EMBED         1967ms  2092in/100out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q5/001 EMBED         1843ms  2092in/97out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q5/002 EMBED         1817ms  2092in/97out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q5/003 EMBED         1979ms  2092in/101out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q5/004 EMBED         1834ms  2092in/96out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q5/005 EMBED         2093ms  2092in/101out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q5/006 EMBED         1855ms  2092in/97out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q5/007 EMBED         2254ms  2092in/101out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q5/008 EMBED         2456ms  2092in/97out
+  lexlink/standard/instructions/claude-sonnet-4-20250514/baseline/Q5/009 EMBED         2036ms  2092in/98out
+[2/69] model=claude-sonnet-4-20250514  channel=resource
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q1/000     EMBED         1931ms  2749in/98out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q1/001     EMBED         2048ms  2749in/98out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q1/002     EMBED         1882ms  2749in/98out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q1/003     EMBED         2530ms  2749in/98out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q1/004     EMBED         3922ms  2749in/98out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q1/005     EMBED         1934ms  2749in/98out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q1/006     EMBED         2400ms  2749in/94out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q1/007     EMBED         2292ms  2749in/98out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q1/008     EMBED         2029ms  2749in/98out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q1/009     EMBED         2040ms  2749in/97out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q2/000     EMBED         1989ms  2749in/94out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q2/001     EMBED         2305ms  2749in/98out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q2/002     EMBED         1956ms  2749in/94out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q2/003     EMBED         2139ms  2749in/98out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q2/004     EMBED         2053ms  2749in/94out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q2/005     EMBED         2049ms  2749in/98out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q2/006     EMBED         2059ms  2749in/95out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q2/007     EMBED         1899ms  2749in/98out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q2/008     EMBED         1907ms  2749in/98out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q2/009     EMBED         1917ms  2749in/94out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q3/000     EMBED         1975ms  2752in/101out[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q3/001     EMBED         2102ms  2752in/97out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q3/002     EMBED         2098ms  2752in/100out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q3/003     EMBED         4467ms  2752in/97out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q3/004     EMBED         2048ms  2752in/96out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q3/005     EMBED         1825ms  2752in/99out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q3/006     EMBED         1966ms  2752in/97out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q3/007     EMBED         1909ms  2752in/97out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q3/008     EMBED         1905ms  2752in/97out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q3/009     EMBED         1925ms  2752in/97out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q4/000     EMBED         2014ms  2755in/103out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q4/001     EMBED         2007ms  2755in/104out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q4/002     EMBED         2056ms  2755in/104out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q4/003     EMBED         2368ms  2755in/100out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q4/004     EMBED         1948ms  2755in/100out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q4/005     EMBED         2696ms  2755in/102out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q4/006     EMBED         1926ms  2755in/100out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q4/007     EMBED         1976ms  2755in/100out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q4/008     EMBED         2090ms  2755in/100out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q4/009     EMBED         1862ms  2755in/100out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q5/000     EMBED         1802ms  2752in/97out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q5/001     EMBED         1900ms  2752in/97out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q5/002     EMBED         1699ms  2752in/97out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q5/003     EMBED         1977ms  2752in/97out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q5/004     EMBED         1887ms  2752in/101out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q5/005     EMBED         2500ms  2752in/101out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q5/006     EMBED         2294ms  2752in/97out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q5/007     EMBED         1981ms  2752in/101out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q5/008     EMBED         2189ms  2752in/100out
+  lexlink/standard/resource/claude-sonnet-4-20250514/baseline/Q5/009     EMBED         1974ms  2752in/101out
+[3/69] model=claude-sonnet-4-20250514  channel=resource_directive
+  (all trials already complete — skipped)
+[4/69] model=claude-opus-4-20250514  channel=instructions
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q1/000   EMBED         3359ms  2089in/93out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q1/001   EMBED         3258ms  2089in/94out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q1/002   EMBED         3398ms  2089in/93out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q1/003   EMBED         3214ms  2089in/92out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q1/004   EMBED         3101ms  2089in/93out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q1/005   EMBED         3146ms  2089in/93out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q1/006   EMBED         3584ms  2089in/93out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q1/007   EMBED         3669ms  2089in/93out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q1/008   EMBED         4509ms  2089in/95out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q1/009   EMBED         3395ms  2089in/95out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q2/000   EMBED         6874ms  2089in/93out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q2/001   EMBED         3316ms  2089in/94out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q2/002   EMBED         3263ms  2089in/95out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q2/003   EMBED         2887ms  2089in/94out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q2/004   EMBED         3331ms  2089in/93out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q2/005   EMBED         2802ms  2089in/94out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q2/006   EMBED         2669ms  2089in/73out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q2/007   EMBED         3391ms  2089in/95out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q2/008   EMBED         3410ms  2089in/94out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q2/009   EMBED         3145ms  2089in/94out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q3/000   EMBED         3326ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q3/001   EMBED         3914ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q3/002   EMBED         3128ms  2092in/97out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q3/003   EMBED         3680ms  2092in/98out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q3/004   EMBED         3302ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q3/005   EMBED         3225ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q3/006   EMBED         3074ms  2092in/95out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q3/007   EMBED         3439ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q3/008   EMBED         3368ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q3/009   EMBED         6613ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q4/000   EMBED         3296ms  2095in/99out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q4/001   EMBED         2869ms  2095in/98out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q4/002   EMBED         2940ms  2095in/100out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q4/003   EMBED         3360ms  2095in/99out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q4/004   EMBED         2952ms  2095in/98out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q4/005   EMBED         3148ms  2095in/98out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q4/006   EMBED         3046ms  2095in/100out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q4/007   EMBED         3141ms  2095in/98out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q4/008   EMBED         3272ms  2095in/99out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q4/009   EMBED         3507ms  2095in/98out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q5/000   SEARCH        9261ms  2092in/110out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q5/001   EMBED         3393ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q5/002   SEARCH        3163ms  2092in/112out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q5/003   SEARCH        5963ms  2092in/82out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q5/004   SEARCH        3851ms  2092in/110out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q5/005   SEARCH        2663ms  2092in/95out[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q5/006   EMBED         3267ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q5/007   SEARCH        3438ms  2092in/110out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q5/008   SEARCH        3288ms  2092in/110out
+  lexlink/standard/instructions/claude-opus-4-20250514/baseline/Q5/009   SEARCH        3221ms  2092in/112out
+[5/69] model=claude-opus-4-20250514  channel=resource
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q1/000       EMBED         3238ms  2749in/93out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q1/001       EMBED         3671ms  2749in/93out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q1/002       EMBED         3347ms  2749in/95out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q1/003       EMBED         3252ms  2749in/92out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q1/004       EMBED         3306ms  2749in/95out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q1/005       EMBED         3122ms  2749in/94out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q1/006       EMBED         4196ms  2749in/95out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q1/007       EMBED         3660ms  2749in/94out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q1/008       EMBED         3409ms  2749in/93out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q1/009       EMBED         4232ms  2749in/95out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q2/000       EMBED         3077ms  2749in/94out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q2/001       EMBED         3457ms  2749in/95out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q2/002       EMBED         3504ms  2749in/95out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q2/003       EMBED         3952ms  2749in/94out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q2/004       EMBED         3814ms  2749in/95out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q2/005       EMBED         3277ms  2749in/92out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q2/006       EMBED         3218ms  2749in/92out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q2/007       EMBED         3751ms  2749in/94out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q2/008       EMBED         3183ms  2749in/92out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q2/009       EMBED         3562ms  2749in/95out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q3/000       EMBED         5504ms  2752in/98out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q3/001       EMBED        11501ms  2752in/98out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q3/002       EMBED         3830ms  2752in/96out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q3/003       EMBED         4136ms  2752in/96out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q3/004       EMBED         3471ms  2752in/98out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q3/005       EMBED         3550ms  2752in/98out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q3/006       EMBED         3317ms  2752in/96out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q3/007       EMBED         3458ms  2752in/96out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q3/008       EMBED         3520ms  2752in/97out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q3/009       EMBED         3346ms  2752in/98out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q4/000       EMBED         3296ms  2755in/100out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q4/001       EMBED         3429ms  2755in/100out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q4/002       EMBED         3357ms  2755in/99out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q4/003       EMBED         3842ms  2755in/100out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q4/004       EMBED         3246ms  2755in/98out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q4/005       EMBED         4529ms  2755in/101out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q4/006       EMBED         3291ms  2755in/100out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q4/007       EMBED         3239ms  2755in/98out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q4/008       EMBED         3710ms  2755in/98out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q4/009       EMBED         3316ms  2755in/100out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q5/000       EMBED         3357ms  2752in/97out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q5/001       EMBED         3399ms  2752in/96out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q5/002       EMBED         3818ms  2752in/97out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q5/003       EMBED         4250ms  2752in/97out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q5/004       SEARCH        3732ms  2752in/95out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q5/005       EMBED         3429ms  2752in/101out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q5/006       EMBED         3346ms  2752in/95out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q5/007       EMBED         3530ms  2752in/95out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q5/008       SEARCH        2945ms  2752in/94out
+  lexlink/standard/resource/claude-opus-4-20250514/baseline/Q5/009       SEARCH        3289ms  2752in/95out
+[6/69] model=claude-opus-4-20250514  channel=resource_directive
+  (all trials already complete — skipped)
+[7/69] model=claude-opus-4-1-20250805  channel=instructions
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q1/000 EMBED         3005ms  2089in/74out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q1/001 EMBED         3127ms  2089in/73out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q1/002 EMBED         3058ms  2089in/74out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q1/003 EMBED         2977ms  2089in/74out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q1/004 EMBED         3359ms  2089in/73out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q1/005 EMBED         2971ms  2089in/74out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q1/006 EMBED         3058ms  2089in/74out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q1/007 EMBED         3483ms  2089in/93out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q1/008 EMBED         2931ms  2089in/73out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q1/009 EMBED         2982ms  2089in/73out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q2/000 EMBED         3127ms  2089in/92out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q2/001 EMBED         3090ms  2089in/73out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q2/002 EMBED         2755ms  2089in/73out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q2/003 EMBED         3550ms  2089in/74out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q2/004 EMBED         3566ms  2089in/73out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q2/005 EMBED         3653ms  2089in/74out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q2/006 EMBED         2997ms  2089in/93out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q2/007 EMBED         4147ms  2089in/73out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q2/008 EMBED         2903ms  2089in/73out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q2/009 EMBED         2842ms  2089in/73out[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q3/000 EMBED         3695ms  2092in/98out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q3/001 EMBED         3524ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q3/002 EMBED         3412ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q3/003 EMBED         3094ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q3/004 EMBED         3317ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q3/005 EMBED         3406ms  2092in/98out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q3/006 EMBED         3192ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q3/007 EMBED         2991ms  2092in/74out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q3/008 EMBED         3830ms  2092in/98out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q3/009 EMBED         4140ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q4/000 EMBED         3259ms  2095in/74out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q4/001 EMBED         3051ms  2095in/99out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q4/002 EMBED         4695ms  2095in/99out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q4/003 EMBED         3162ms  2095in/99out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q4/004 EMBED         3231ms  2095in/99out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q4/005 EMBED         3510ms  2095in/99out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q4/006 EMBED         3521ms  2095in/99out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q4/007 EMBED         3121ms  2095in/99out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q4/008 EMBED         3229ms  2095in/74out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q4/009 EMBED         3202ms  2095in/99out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q5/000 SEARCH        3085ms  2092in/112out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q5/001 EMBED         3364ms  2092in/97out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q5/002 SEARCH        3126ms  2092in/112out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q5/003 SEARCH        2977ms  2092in/112out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q5/004 EMBED         3150ms  2092in/96out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q5/005 SEARCH        3502ms  2092in/112out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q5/006 EMBED         3122ms  2092in/95out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q5/007 EMBED         3331ms  2092in/95out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q5/008 SEARCH        3272ms  2092in/112out
+  lexlink/standard/instructions/claude-opus-4-1-20250805/baseline/Q5/009 SEARCH        3493ms  2092in/112out
+[8/69] model=claude-opus-4-1-20250805  channel=resource
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q1/000     EMBED         3491ms  2749in/74out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q1/001     EMBED         3493ms  2749in/74out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q1/002     EMBED         3069ms  2749in/74out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q1/003     EMBED         3056ms  2749in/93out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q1/004     EMBED         3965ms  2749in/93out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q1/005     EMBED         3406ms  2749in/74out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q1/006     EMBED         3279ms  2749in/74out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q1/007     EMBED         3652ms  2749in/74out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q1/008     EMBED         3214ms  2749in/74out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q1/009     EMBED         3057ms  2749in/74out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q2/000     EMBED         7350ms  2749in/74out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q2/001     EMBED         2983ms  2749in/73out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q2/002     EMBED         3326ms  2749in/95out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q2/003     EMBED         3280ms  2749in/74out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q2/004     EMBED         4110ms  2749in/95out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q2/005     EMBED         3464ms  2749in/74out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q2/006     EMBED         3420ms  2749in/93out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q2/007     EMBED         2990ms  2749in/74out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q2/008     EMBED         3185ms  2749in/74out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q2/009     EMBED         3180ms  2749in/74out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q3/000     EMBED         3701ms  2752in/98out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q3/001     EMBED         3823ms  2752in/96out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q3/002     EMBED         3703ms  2752in/98out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q3/003     EMBED         3276ms  2752in/98out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q3/004     EMBED         3518ms  2752in/96out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q3/005     EMBED         3873ms  2752in/96out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q3/006     EMBED         3301ms  2752in/98out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q3/007     EMBED         3547ms  2752in/98out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q3/008     EMBED         4088ms  2752in/98out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q3/009     EMBED         3413ms  2752in/96out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q4/000     EMBED         3379ms  2755in/99out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q4/001     EMBED         3382ms  2755in/101out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q4/002     EMBED         4041ms  2755in/101out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q4/003     EMBED         3347ms  2755in/99out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q4/004     EMBED         3148ms  2755in/74out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q4/005     EMBED         3274ms  2755in/101out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q4/006     EMBED         3411ms  2755in/99out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q4/007     EMBED         3712ms  2755in/101out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q4/008     EMBED         3886ms  2755in/101out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q4/009     EMBED         3384ms  2755in/99out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q5/000     EMBED         3165ms  2752in/97out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q5/001     EMBED         3756ms  2752in/96out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q5/002     SEARCH        2897ms  2752in/93out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q5/003     EMBED         3236ms  2752in/97out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q5/004     EMBED         3480ms  2752in/96out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q5/005     EMBED         3554ms  2752in/97out[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q5/006     SEARCH        3010ms  2752in/95out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q5/007     EMBED         3811ms  2752in/96out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q5/008     EMBED         3147ms  2752in/95out
+  lexlink/standard/resource/claude-opus-4-1-20250805/baseline/Q5/009     EMBED         3382ms  2752in/98out
+[9/69] model=claude-opus-4-1-20250805  channel=resource_directive
+  (all trials already complete — skipped)
+[10/69] model=claude-sonnet-4-5-20250929  channel=instructions
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q1/001 EMBED         2086ms  2272in/74out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q1/002 EMBED         1831ms  2272in/74out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q1/003 EMBED         1859ms  2272in/74out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q1/004 EMBED         1903ms  2272in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q1/005 EMBED         1993ms  2272in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q1/006 EMBED         2991ms  2272in/74out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q1/007 EMBED         2180ms  2272in/74out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q1/008 EMBED         2146ms  2272in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q1/009 EMBED         1966ms  2272in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q2/001 EMBED         2112ms  2272in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q2/002 EMBED         1620ms  2272in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q2/003 EMBED         1970ms  2272in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q2/004 EMBED         1986ms  2272in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q2/005 EMBED         4649ms  2272in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q2/006 EMBED         1828ms  2272in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q2/007 EMBED         1752ms  2272in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q2/008 EMBED         1894ms  2272in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q2/009 EMBED         2060ms  2272in/74out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q3/001 EMBED         1926ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q3/002 EMBED         1853ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q3/003 EMBED         6437ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q3/004 EMBED         2477ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q3/005 EMBED         1803ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q3/006 EMBED         1845ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q3/007 EMBED         2722ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q3/008 EMBED         1979ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q3/009 EMBED         2758ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q4/001 EMBED         2101ms  2278in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q4/002 EMBED         1970ms  2278in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q4/003 EMBED         1828ms  2278in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q4/004 EMBED         2113ms  2278in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q4/005 EMBED         1911ms  2278in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q4/006 EMBED         1819ms  2278in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q4/007 EMBED         1699ms  2278in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q4/008 EMBED         2813ms  2278in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q4/009 EMBED         1851ms  2278in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q5/001 EMBED         2463ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q5/002 EMBED         1868ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q5/003 EMBED         1761ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q5/004 EMBED         2209ms  2275in/97out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q5/005 EMBED         1794ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q5/006 EMBED         1856ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q5/007 EMBED         2051ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q5/008 EMBED         1830ms  2275in/73out
+  lexlink/standard/instructions/claude-sonnet-4-5-20250929/baseline/Q5/009 EMBED         1821ms  2275in/73out
+[11/69] model=claude-sonnet-4-5-20250929  channel=resource
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q1/001   EMBED         1863ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q1/002   EMBED         1992ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q1/003   EMBED         1855ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q1/004   EMBED         1897ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q1/005   EMBED         1671ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q1/006   EMBED         2926ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q1/007   EMBED         2070ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q1/008   EMBED         1783ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q1/009   EMBED         2243ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q2/001   EMBED         2795ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q2/002   EMBED         2139ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q2/003   EMBED         2415ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q2/004   EMBED         1948ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q2/005   EMBED         2063ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q2/006   EMBED         2066ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q2/007   EMBED         1932ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q2/008   EMBED         2308ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q2/009   EMBED         1963ms  2932in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q3/001   EMBED         1938ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q3/002   EMBED         2187ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q3/003   EMBED         3501ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q3/004   EMBED         2037ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q3/005   EMBED         8784ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q3/006   EMBED         1826ms  2935in/73out[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q3/007   EMBED         2676ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q3/008   EMBED         1900ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q3/009   EMBED         4425ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q4/001   EMBED         2479ms  2938in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q4/002   EMBED         2872ms  2938in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q4/003   EMBED         3036ms  2938in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q4/004   EMBED         2425ms  2938in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q4/005   EMBED         1828ms  2938in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q4/006   EMBED         1861ms  2938in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q4/007   EMBED         2531ms  2938in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q4/008   EMBED         3857ms  2938in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q4/009   EMBED         2215ms  2938in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q5/001   EMBED         1892ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q5/002   EMBED         1965ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q5/003   EMBED         2313ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q5/004   EMBED         1666ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q5/005   EMBED         2177ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q5/006   EMBED         2087ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q5/007   EMBED         2264ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q5/008   EMBED         1908ms  2935in/73out
+  lexlink/standard/resource/claude-sonnet-4-5-20250929/baseline/Q5/009   EMBED         2093ms  2935in/73out
+[12/69] model=claude-sonnet-4-5-20250929  channel=resource_directive
+  (all trials already complete — skipped)
+[13/69] model=claude-haiku-4-5-20251001  channel=instructions
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q1/000 EMBED         1431ms  2272in/93out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q1/001 EMBED         1485ms  2272in/97out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q1/002 EMBED         1010ms  2272in/96out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q1/003 EMBED         1155ms  2272in/95out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q1/004 EMBED         4418ms  2272in/93out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q1/005 EMBED         1057ms  2272in/93out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q1/006 EMBED         1011ms  2272in/94out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q1/007 EMBED         1308ms  2272in/92out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q1/008 EMBED         1116ms  2272in/96out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q1/009 EMBED         1230ms  2272in/93out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q2/000 EMBED         1880ms  2272in/94out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q2/001 EMBED         1072ms  2272in/93out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q2/002 EMBED         1252ms  2272in/95out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q2/003 EMBED         1098ms  2272in/93out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q2/004 EMBED         1170ms  2272in/93out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q2/005 EMBED         1007ms  2272in/92out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q2/006 EMBED         1175ms  2272in/97out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q2/007 EMBED         1050ms  2272in/93out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q2/008 EMBED         1210ms  2272in/92out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q2/009 EMBED         1075ms  2272in/93out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q3/000 EMBED         1155ms  2275in/96out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q3/001 EMBED         1100ms  2275in/95out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q3/002 EMBED         1394ms  2275in/96out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q3/003 EMBED         1103ms  2275in/96out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q3/004 EMBED         1036ms  2275in/95out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q3/005 EMBED         1035ms  2275in/96out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q3/006 EMBED         1149ms  2275in/100out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q3/007 EMBED         1101ms  2275in/100out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q3/008 EMBED         1086ms  2275in/100out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q3/009 EMBED         1216ms  2275in/96out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q4/000 EMBED         1065ms  2278in/99out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q4/001 EMBED         1772ms  2278in/99out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q4/002 EMBED         1065ms  2278in/99out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q4/003 EMBED         1573ms  2278in/99out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q4/004 EMBED         1174ms  2278in/99out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q4/005 EMBED         2442ms  2278in/99out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q4/006 EMBED         1115ms  2278in/103out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q4/007 EMBED         1119ms  2278in/99out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q4/008 EMBED         1057ms  2278in/99out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q4/009 EMBED         1461ms  2278in/103out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q5/000 EMBED         1030ms  2275in/97out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q5/001 EMBED         3551ms  2275in/96out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q5/002 EMBED         1044ms  2275in/95out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q5/003 EMBED         1059ms  2275in/96out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q5/004 EMBED         2105ms  2275in/97out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q5/005 EMBED         1123ms  2275in/100out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q5/006 EMBED         1636ms  2275in/96out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q5/007 EMBED         1361ms  2275in/155out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q5/008 EMBED         1202ms  2275in/96out
+  lexlink/standard/instructions/claude-haiku-4-5-20251001/baseline/Q5/009 EMBED         1579ms  2275in/155out
+[14/69] model=claude-haiku-4-5-20251001  channel=resource
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q1/000    EMBED          993ms  2932in/76out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q1/001    EMBED         1116ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q1/002    EMBED         1161ms  2932in/98out[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q1/003    EMBED         1409ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q1/004    EMBED         1583ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q1/005    EMBED         1174ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q1/006    EMBED         1082ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q1/007    EMBED         1083ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q1/008    EMBED         1130ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q1/009    EMBED         1770ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q2/000    EMBED         2517ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q2/001    EMBED         1168ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q2/002    EMBED         1276ms  2932in/95out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q2/003    EMBED         2006ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q2/004    EMBED         1126ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q2/005    EMBED         8031ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q2/006    EMBED         1135ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q2/007    EMBED         1036ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q2/008    EMBED         1563ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q2/009    EMBED         1051ms  2932in/93out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q3/000    EMBED         1290ms  2935in/96out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q3/001    EMBED         1202ms  2935in/100out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q3/002    EMBED         1119ms  2935in/96out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q3/003    EMBED         1055ms  2935in/96out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q3/004    EMBED         1083ms  2935in/100out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q3/005    EMBED         1215ms  2935in/101out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q3/006    EMBED         1188ms  2935in/96out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q3/007    EMBED         1104ms  2935in/98out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q3/008    EMBED         1506ms  2935in/100out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q3/009    EMBED         1038ms  2935in/96out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q4/000    EMBED         2124ms  2938in/99out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q4/001    EMBED         1097ms  2938in/99out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q4/002    EMBED         1086ms  2938in/99out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q4/003    EMBED         1146ms  2938in/99out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q4/004    EMBED         1696ms  2938in/99out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q4/005    EMBED         1185ms  2938in/99out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q4/006    EMBED         1157ms  2938in/99out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q4/007    EMBED         1162ms  2938in/99out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q4/008    EMBED         1411ms  2938in/99out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q4/009    EMBED         1050ms  2938in/99out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q5/000    EMBED         1148ms  2935in/100out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q5/001    EMBED         1531ms  2935in/96out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q5/002    EMBED         1066ms  2935in/99out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q5/003    EMBED         1357ms  2935in/159out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q5/004    EMBED         1192ms  2935in/100out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q5/005    EMBED         1084ms  2935in/96out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q5/006    EMBED         1052ms  2935in/96out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q5/007    EMBED         1130ms  2935in/100out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q5/008    EMBED         1168ms  2935in/96out
+  lexlink/standard/resource/claude-haiku-4-5-20251001/baseline/Q5/009    EMBED         1225ms  2935in/102out
+[15/69] model=claude-haiku-4-5-20251001  channel=resource_directive
+  (all trials already complete — skipped)
+[16/69] model=claude-opus-4-5-20251101  channel=instructions
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q1/000 EMBED         2714ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q1/001 EMBED         1971ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q1/002 EMBED         2129ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q1/003 EMBED         1698ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q1/004 EMBED         1920ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q1/005 EMBED         1853ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q1/006 EMBED         2330ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q1/007 EMBED         1725ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q1/008 EMBED         1704ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q1/009 EMBED         1764ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q2/000 EMBED         1684ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q2/001 EMBED         1853ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q2/002 EMBED         3588ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q2/003 EMBED         1894ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q2/004 EMBED         1653ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q2/005 EMBED         1775ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q2/006 EMBED         2512ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q2/007 EMBED         2357ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q2/008 EMBED         1688ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q2/009 EMBED         1705ms  2272in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q3/000 EMBED         1814ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q3/001 EMBED         1789ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q3/002 EMBED         1812ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q3/003 EMBED         1759ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q3/004 EMBED         1733ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q3/005 EMBED         1716ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q3/006 EMBED         1812ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q3/007 EMBED         1750ms  2275in/74out[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q3/008 EMBED         1767ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q3/009 EMBED         1640ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q4/000 EMBED         1695ms  2278in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q4/001 EMBED         1713ms  2278in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q4/002 EMBED         1866ms  2278in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q4/003 EMBED         2126ms  2278in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q4/004 EMBED         2571ms  2278in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q4/005 EMBED         1831ms  2278in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q4/006 EMBED         4087ms  2278in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q4/007 EMBED         1730ms  2278in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q4/008 EMBED         1745ms  2278in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q4/009 EMBED         1731ms  2278in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q5/000 EMBED         4544ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q5/001 EMBED         1707ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q5/002 EMBED         1653ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q5/003 EMBED         1724ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q5/004 EMBED         3010ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q5/005 EMBED         2005ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q5/006 EMBED         1789ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q5/007 EMBED         1725ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q5/008 EMBED         1699ms  2275in/74out
+  lexlink/standard/instructions/claude-opus-4-5-20251101/baseline/Q5/009 EMBED         2409ms  2275in/74out
+[17/69] model=claude-opus-4-5-20251101  channel=resource
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q1/000     EMBED         1992ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q1/001     EMBED         1646ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q1/002     EMBED         1644ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q1/003     EMBED         1642ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q1/004     EMBED         1657ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q1/005     EMBED         1667ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q1/006     EMBED         1839ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q1/007     EMBED         1690ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q1/008     EMBED         1770ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q1/009     EMBED         2057ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q2/000     EMBED         1597ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q2/001     EMBED         1705ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q2/002     EMBED         1750ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q2/003     EMBED         2441ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q2/004     EMBED         1783ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q2/005     EMBED         1831ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q2/006     EMBED         1695ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q2/007     EMBED         6430ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q2/008     EMBED         1752ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q2/009     EMBED         2207ms  2932in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q3/000     EMBED         1650ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q3/001     EMBED         1710ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q3/002     EMBED         1748ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q3/003     EMBED         3883ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q3/004     EMBED         1810ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q3/005     EMBED         1814ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q3/006     EMBED         2028ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q3/007     EMBED         3238ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q3/008     EMBED         2222ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q3/009     EMBED         1752ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q4/000     EMBED         1700ms  2938in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q4/001     EMBED         1699ms  2938in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q4/002     EMBED         1753ms  2938in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q4/003     EMBED         1863ms  2938in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q4/004     EMBED         5565ms  2938in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q4/005     EMBED         2285ms  2938in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q4/006     EMBED         1781ms  2938in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q4/007     EMBED         1671ms  2938in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q4/008     EMBED         1998ms  2938in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q4/009     EMBED         1820ms  2938in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q5/000     EMBED         1736ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q5/001     EMBED         1702ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q5/002     EMBED         1708ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q5/003     EMBED         2124ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q5/004     EMBED         1826ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q5/005     EMBED         1790ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q5/006     EMBED         2028ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q5/007     EMBED         1728ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q5/008     EMBED         1740ms  2935in/74out
+  lexlink/standard/resource/claude-opus-4-5-20251101/baseline/Q5/009     EMBED         2194ms  2935in/74out
+[18/69] model=claude-opus-4-5-20251101  channel=resource_directive
+  (all trials already complete — skipped)
+[19/69] model=claude-sonnet-4-6  channel=instructions
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q1/000        EMBED         1876ms  2096in/95out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q1/001        EMBED         1926ms  2096in/95out[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q1/002        EMBED         1759ms  2096in/95out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q1/003        EMBED         2274ms  2096in/95out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q1/004        EMBED         2049ms  2096in/95out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q1/005        EMBED         2121ms  2096in/95out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q1/006        EMBED         2146ms  2096in/95out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q1/007        EMBED         1852ms  2096in/95out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q1/008        EMBED         1915ms  2096in/95out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q1/009        EMBED         1929ms  2096in/95out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q2/000        EMBED         1823ms  2096in/95out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q2/001        EMBED         2166ms  2096in/95out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q2/002        EMBED         2139ms  2096in/95out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q2/003        EMBED         1863ms  2096in/96out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q2/004        EMBED         2414ms  2096in/95out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q2/005        EMBED         2704ms  2096in/95out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q2/006        EMBED         2355ms  2096in/133out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q2/007        EMBED         1941ms  2096in/95out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q2/008        EMBED         2456ms  2096in/154out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q2/009        EMBED         2722ms  2096in/154out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q3/000        EMBED         2828ms  2099in/156out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q3/001        EMBED         2567ms  2099in/154out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q3/002        EMBED         2383ms  2099in/120out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q3/003        EMBED         2269ms  2099in/120out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q3/004        EMBED         2184ms  2099in/137out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q3/005        EMBED         2208ms  2099in/137out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q3/006        EMBED         2551ms  2099in/162out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q3/007        EMBED         2192ms  2099in/137out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q3/008        EMBED         2291ms  2099in/139out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q3/009        EMBED         2307ms  2099in/139out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q4/000        EMBED         3051ms  2102in/177out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q4/001        EMBED         2832ms  2102in/165out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q4/002        EMBED         3215ms  2102in/182out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q4/003        EMBED         2938ms  2102in/168out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q4/004        EMBED         2700ms  2102in/171out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q4/005        EMBED         2636ms  2102in/168out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q4/006        EMBED         3079ms  2102in/182out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q4/007        EMBED         2676ms  2102in/168out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q4/008        EMBED         3036ms  2102in/193out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q4/009        EMBED         2761ms  2102in/168out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q5/000        EMBED         3235ms  2099in/190out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q5/001        EMBED         3315ms  2099in/203out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q5/002        EMBED         3398ms  2099in/203out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q5/003        EMBED         3029ms  2099in/191out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q5/004        EMBED         3368ms  2099in/213out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q5/005        EMBED         2731ms  2099in/178out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q5/006        EMBED         2990ms  2099in/187out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q5/007        EMBED         3794ms  2099in/199out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q5/008        EMBED         4245ms  2099in/197out
+  lexlink/standard/instructions/claude-sonnet-4-6/baseline/Q5/009        EMBED         3232ms  2099in/203out
+[20/69] model=claude-sonnet-4-6  channel=resource
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q1/000            EMBED         1811ms  2756in/75out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q1/001            EMBED         1963ms  2756in/95out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q1/002            EMBED         2865ms  2756in/95out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q1/003            EMBED         2401ms  2756in/95out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q1/004            EMBED         1945ms  2756in/95out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q1/005            EMBED         2104ms  2756in/104out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q1/006            EMBED         2197ms  2756in/75out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q1/007            EMBED         2107ms  2756in/96out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q1/008            EMBED         2095ms  2756in/75out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q1/009            EMBED         2975ms  2756in/112out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q2/000            EMBED         1993ms  2756in/95out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q2/001            EMBED         2137ms  2756in/96out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q2/002            EMBED         2543ms  2756in/133out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q2/003            EMBED         2483ms  2756in/133out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q2/004            EMBED         2758ms  2756in/133out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q2/005            EMBED         2409ms  2756in/133out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q2/006            EMBED         2010ms  2756in/96out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q2/007            EMBED         2366ms  2756in/133out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q2/008            EMBED         2127ms  2756in/95out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q2/009            EMBED         1959ms  2756in/93out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q3/000            EMBED         1859ms  2759in/99out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q3/001            EMBED         1999ms  2759in/96out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q3/002            EMBED         2289ms  2759in/137out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q3/003            EMBED         2056ms  2759in/96out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q3/004            EMBED         2692ms  2759in/162out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q3/005            EMBED         2160ms  2759in/137out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q3/006            EMBED         2232ms  2759in/137out[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q3/007            EMBED         2456ms  2759in/137out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q3/008            EMBED         2288ms  2759in/137out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q3/009            EMBED         2660ms  2759in/153out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q4/000            EMBED         3463ms  2762in/197out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q4/001            EMBED         3198ms  2762in/176out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q4/002            EMBED         2970ms  2762in/175out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q4/003            EMBED         3498ms  2762in/192out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q4/004            EMBED         3844ms  2762in/217out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q4/005            EMBED         3703ms  2762in/214out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q4/006            EMBED         7053ms  2762in/210out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q4/007            EMBED         3851ms  2762in/210out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q4/008            EMBED         4390ms  2762in/217out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q4/009            EMBED         2923ms  2762in/165out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/000            EMBED         3224ms  2759in/193out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/001            EMBED         2902ms  2759in/162out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/002            EMBED         3544ms  2759in/203out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/003            EMBED         3116ms  2759in/193out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/004            EMBED         3305ms  2759in/198out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/005            EMBED         4879ms  2759in/193out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/006            EMBED         6537ms  2759in/193out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/007            EMBED         2850ms  2759in/173out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/008            EMBED         3030ms  2759in/193out
+  lexlink/standard/resource/claude-sonnet-4-6/baseline/Q5/009            EMBED         3555ms  2759in/192out
+[21/69] model=claude-sonnet-4-6  channel=resource_directive
+  (all trials already complete — skipped)
+[22/69] model=claude-opus-4-6  channel=instructions
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/000          EMBED         2490ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/001          EMBED         2867ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/002          EMBED         2856ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/003          EMBED         2484ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/004          EMBED         2399ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/005          EMBED         3301ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/006          EMBED         2467ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/007          EMBED         2457ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/008          EMBED         2649ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q1/009          EMBED         3923ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/000          EMBED         2648ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/001          EMBED         2562ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/002          EMBED         2777ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/003          EMBED         2489ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/004          EMBED         2703ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/005          EMBED         3678ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/006          EMBED         2502ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/007          EMBED         2764ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/008          EMBED         2668ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q2/009          EMBED         2656ms  2273in/93out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/000          EMBED         2669ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/001          EMBED         2658ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/002          EMBED         2581ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/003          EMBED         2876ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/004          EMBED         2586ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/005          EMBED         3186ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/006          EMBED         2692ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/007          EMBED         2491ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/008          EMBED         2512ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q3/009          EMBED         2655ms  2276in/96out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/000          EMBED         3683ms  2279in/177out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/001          EMBED         2651ms  2279in/99out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/002          EMBED         3526ms  2279in/174out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/003          EMBED         3602ms  2279in/177out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/004          EMBED         7214ms  2279in/177out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/005          EMBED         3413ms  2279in/177out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/006          EMBED         2884ms  2279in/99out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/007          EMBED         3656ms  2279in/177out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/008          EMBED         3507ms  2279in/174out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q4/009          EMBED         3792ms  2279in/177out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/000          EMBED         2996ms  2276in/181out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/001          EMBED         3852ms  2276in/181out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/002          EMBED         3007ms  2276in/184out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/003          EMBED         3931ms  2276in/184out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/004          EMBED         3633ms  2276in/181out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/005          EMBED         3469ms  2276in/184out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/006          EMBED         3658ms  2276in/184out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/007          EMBED         3957ms  2276in/184out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/008          EMBED         3657ms  2276in/184out
+  lexlink/standard/instructions/claude-opus-4-6/baseline/Q5/009          EMBED         5769ms  2276in/184out
+[23/69] model=claude-opus-4-6  channel=resource
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/000              EMBED         2729ms  2933in/93out[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/001              EMBED         2616ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/002              EMBED         2660ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/003              EMBED         2784ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/004              EMBED         2888ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/005              EMBED         3306ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/006              EMBED         2571ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/007              EMBED         2693ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/008              EMBED         2877ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q1/009              EMBED         2944ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/000              EMBED         2906ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/001              EMBED         2738ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/002              EMBED         2413ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/003              EMBED         2507ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/004              EMBED         2684ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/005              EMBED         3036ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/006              EMBED         3513ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/007              EMBED         4694ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/008              EMBED         3196ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q2/009              EMBED         4309ms  2933in/93out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/000              EMBED         2526ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/001              EMBED         1961ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/002              EMBED         2643ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/003              EMBED         2613ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/004              EMBED         3443ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/005              EMBED         2102ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/006              EMBED         2919ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/007              EMBED         2456ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/008              EMBED         2206ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q3/009              EMBED         2279ms  2936in/96out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/000              EMBED         2686ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/001              EMBED         2736ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/002              EMBED         2654ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/003              EMBED         4673ms  2939in/99out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/004              EMBED         2752ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/005              EMBED         2838ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/006              EMBED         2665ms  2939in/99out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/007              EMBED         2773ms  2939in/99out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/008              EMBED         2776ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q4/009              EMBED         3164ms  2939in/100out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/000              EMBED         3587ms  2936in/170out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/001              EMBED         3108ms  2936in/116out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/002              EMBED         3314ms  2936in/116out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/003              EMBED         3013ms  2936in/116out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/004              EMBED         2738ms  2936in/116out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/005              EMBED         2980ms  2936in/116out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/006              EMBED         3459ms  2936in/170out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/007              EMBED         2862ms  2936in/116out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/008              EMBED         2954ms  2936in/116out
+  lexlink/standard/resource/claude-opus-4-6/baseline/Q5/009              EMBED         3373ms  2936in/170out
+[24/69] model=claude-opus-4-6  channel=resource_directive
+  (all trials already complete — skipped)
+[25/69] model=gemini-2.5-flash  channel=instructions
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/001         SEARCH        2525ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/002         SEARCH        2072ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/003         EMBED         3237ms  1216in/31out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/004         EMBED         1754ms  1216in/31out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/005         SEARCH        2433ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/006         SEARCH        2633ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/007         SEARCH        3009ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/008         SEARCH        2700ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q1/009         SEARCH        2001ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/001         SEARCH        3017ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/002         SEARCH        2563ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/003         SEARCH        3281ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/004         SEARCH        3130ms  1216in/22out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/005         SEARCH        2321ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/006         SEARCH        4784ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/007         SEARCH        1695ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/008         SEARCH        1934ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q2/009         SEARCH        2979ms  1216in/17out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/001         EMBED         1764ms  1218in/31out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/002         EMBED         2199ms  1218in/56out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/003         EMBED         3187ms  1218in/51out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/004         SEARCH        2406ms  1218in/19out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/005         SEARCH        3958ms  1218in/19out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/006         SEARCH        2819ms  1218in/19out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/007         SEARCH        3993ms  1218in/24out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/008         SEARCH        2362ms  1218in/19out[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+[stub_mcp_server] condition=baseline
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ReadResourceRequest
+
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q3/009         SEARCH        1848ms  1218in/19out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q4/001         SEARCH        3411ms  1219in/20out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q4/002         SEARCH        2078ms  1219in/20out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q4/003         SEARCH        2153ms  1219in/20out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q4/004         SEARCH        2297ms  1219in/20out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q4/005         SEARCH        1870ms  1219in/20out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q4/006         SEARCH        3349ms  1219in/20out
+  lexlink/standard/instructions/gemini-2.5-flash/baseline/Q4/007         SEARCH        1840ms  1219in/20out
+[26/69] model=gemini-2.5-flash  channel=resource
+  (all trials already complete — skipped)
+[27/69] model=gemini-2.5-flash  channel=resource_directive
+  (all trials already complete — skipped)
+[28/69] model=gemini-2.5-pro  channel=instructions
+  (all trials already complete — skipped)
+[29/69] model=gemini-2.5-pro  channel=resource
+  (all trials already complete — skipped)
+[30/69] model=gemini-2.5-pro  channel=resource_directive
+  (all trials already complete — skipped)
+[31/69] model=gemini-3-flash-preview  channel=instructions
+  (all trials already complete — skipped)
+[32/69] model=gemini-3-flash-preview  channel=resource
+  (all trials already complete — skipped)
+[33/69] model=gemini-3-flash-preview  channel=resource_directive
+  (all trials already complete — skipped)
+[34/69] model=gemini-3-pro-preview  channel=instructions
+  (all trials already complete — skipped)
+[35/69] model=gemini-3-pro-preview  channel=resource
+  (all trials already complete — skipped)
+[36/69] model=gemini-3-pro-preview  channel=resource_directive
+  (all trials already complete — skipped)
+[37/69] model=gemini-3.1-pro-preview  channel=instructions
+  (all trials already complete — skipped)
+[38/69] model=gemini-3.1-pro-preview  channel=resource
+  (all trials already complete — skipped)
+[39/69] model=gemini-3.1-pro-preview  channel=resource_directive
+  (all trials already complete — skipped)
+[40/69] model=gpt-4o-mini  channel=instructions
+  (all trials already complete — skipped)
+[41/69] model=gpt-4o-mini  channel=resource
+  (all trials already complete — skipped)
+[42/69] model=gpt-4o-mini  channel=resource_directive
+  (all trials already complete — skipped)
+[43/69] model=gpt-4.1-nano  channel=instructions
+  (all trials already complete — skipped)
+[44/69] model=gpt-4.1-nano  channel=resource
+  (all trials already complete — skipped)
+[45/69] model=gpt-4.1-nano  channel=resource_directive
+  (all trials already complete — skipped)
+[46/69] model=gpt-4.1-mini  channel=instructions
+  (all trials already complete — skipped)
+[47/69] model=gpt-4.1-mini  channel=resource
+  (all trials already complete — skipped)
+[48/69] model=gpt-4.1-mini  channel=resource_directive
+  (all trials already complete — skipped)
+[49/69] model=gpt-4.1  channel=instructions
+  (all trials already complete — skipped)
+[50/69] model=gpt-4.1  channel=resource
+  (all trials already complete — skipped)
+[51/69] model=gpt-4.1  channel=resource_directive
+  (all trials already complete — skipped)
+[52/69] model=gpt-5-nano  channel=instructions
+  (all trials already complete — skipped)
+[53/69] model=gpt-5-nano  channel=resource
+  (all trials already complete — skipped)
+[54/69] model=gpt-5-nano  channel=resource_directive
+  (all trials already complete — skipped)
+[55/69] model=gpt-5-mini  channel=instructions
+  (all trials already complete — skipped)
+[56/69] model=gpt-5-mini  channel=resource
+  (all trials already complete — skipped)
+[57/69] model=gpt-5-mini  channel=resource_directive
+  (all trials already complete — skipped)
+[58/69] model=gpt-5  channel=instructions
+  (all trials already complete — skipped)
+[59/69] model=gpt-5  channel=resource
+  (all trials already complete — skipped)
+[60/69] model=gpt-5  channel=resource_directive
+  (all trials already complete — skipped)
+[61/69] model=gpt-5.1  channel=instructions
+  (all trials already complete — skipped)
+[62/69] model=gpt-5.1  channel=resource
+  (all trials already complete — skipped)
+[63/69] model=gpt-5.1  channel=resource_directive
+  (all trials already complete — skipped)
+[64/69] model=gpt-5.2  channel=instructions
+  (all trials already complete — skipped)
+[65/69] model=gpt-5.2  channel=resource
+  (all trials already complete — skipped)
+[66/69] model=gpt-5.2  channel=resource_directive
+  (all trials already complete — skipped)
+[67/69] model=gpt-5.4  channel=instructions
+  (all trials already complete — skipped)
+[68/69] model=gpt-5.4  channel=resource
+  (all trials already complete — skipped)
+[69/69] model=gpt-5.4  channel=resource_directive
+  (all trials already complete — skipped)
+=== RQ2 re-run complete ===
